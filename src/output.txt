@@ -1,0 +1,2567 @@
+Analytics initialized over 663 distinct admission days.
+Infection Network Built. Edges represent same city & disease.
+City Logistics Network initialized with 5 cities.
+
+HEALTHNET
+INTELLIGENT HOSPITAL MANAGEMENT
+===============================
+1. Patient Management
+2. Data Retrieval & Analytics
+3. Contagious Disease Tracking
+4. Logistics & Routing
+5. Patient Sorting & Demographics
+6. Resource Optimization (Greedy & DP)
+7. Exit
+
+Choice: 
+====================================
+PATIENT MANAGEMENT
+==================
+1. Add Patient
+2. Display Patients
+3. Minimum Patient ID
+4. Maximum Patient ID
+5. Discharge Patient
+6. Sort Patients
+7. Back
+
+Choice: Patient ID: 1, Name: Lakshmi Das, Age: 10, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 2, Name: Neha Singh, Age: 54, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 3, Name: Sita Singh, Age: 77, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 4, Name: Priya Kumar, Age: 5, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 5, Name: Kiran Kumar, Age: 74, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 6, Name: Sita Patel, Age: 16, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 7, Name: Neha Reddy, Age: 33, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 8, Name: Kiran Singh, Age: 86, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 9, Name: Vijay Gupta, Age: 29, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 10, Name: Lakshmi Naidu, Age: 6, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 11, Name: Anita Sharma, Age: 4, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 12, Name: Anita Iyer, Age: 90, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 13, Name: Amit Das, Age: 64, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 14, Name: Rahul Naidu, Age: 30, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 15, Name: Neha Gupta, Age: 18, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 16, Name: Priya Reddy, Age: 27, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 17, Name: Priya Gupta, Age: 70, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 18, Name: Ravi Reddy, Age: 28, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 19, Name: Sita Singh, Age: 43, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 20, Name: Neha Das, Age: 39, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 21, Name: Vijay Reddy, Age: 71, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 22, Name: Priya Reddy, Age: 63, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 23, Name: Lakshmi Kumar, Age: 87, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 24, Name: Kiran Sharma, Age: 38, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 25, Name: Rahul Singh, Age: 79, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 26, Name: Lakshmi Rao, Age: 8, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 27, Name: Sita Rao, Age: 38, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 28, Name: Sita Singh, Age: 59, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 29, Name: Rahul Kumar, Age: 27, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 30, Name: Anita Singh, Age: 83, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 31, Name: Amit Kumar, Age: 51, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 32, Name: Rahul Das, Age: 2, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 33, Name: Anita Gupta, Age: 28, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 34, Name: Amit Singh, Age: 42, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 35, Name: Vijay Das, Age: 48, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 36, Name: Amit Das, Age: 87, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 37, Name: Anita Sharma, Age: 1, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 38, Name: Anita Gupta, Age: 74, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 39, Name: Sita Rao, Age: 37, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 40, Name: Priya Patel, Age: 88, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 41, Name: Amit Patel, Age: 6, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 42, Name: Anita Sharma, Age: 43, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 43, Name: Sita Das, Age: 12, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 44, Name: Vijay Sharma, Age: 21, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 45, Name: Neha Reddy, Age: 74, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 46, Name: Lakshmi Das, Age: 12, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 47, Name: Priya Gupta, Age: 73, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 48, Name: Amit Reddy, Age: 49, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 49, Name: Lakshmi Gupta, Age: 85, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 50, Name: Rahul Das, Age: 56, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 51, Name: Vijay Sharma, Age: 23, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 52, Name: Ravi Gupta, Age: 79, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 53, Name: Priya Patel, Age: 21, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 54, Name: Vijay Gupta, Age: 27, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 55, Name: Priya Gupta, Age: 84, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 56, Name: Kiran Reddy, Age: 51, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 57, Name: Sita Reddy, Age: 82, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 58, Name: Kiran Gupta, Age: 7, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 59, Name: Kiran Kumar, Age: 32, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 60, Name: Rahul Sharma, Age: 64, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 61, Name: Neha Das, Age: 89, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 62, Name: Priya Das, Age: 30, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 63, Name: Neha Singh, Age: 31, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 64, Name: Sita Sharma, Age: 5, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 65, Name: Priya Rao, Age: 57, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 66, Name: Anita Rao, Age: 66, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 67, Name: Kiran Sharma, Age: 72, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 68, Name: Lakshmi Rao, Age: 41, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 69, Name: Anita Iyer, Age: 76, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 70, Name: Kiran Iyer, Age: 8, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 71, Name: Priya Naidu, Age: 59, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 72, Name: Anita Patel, Age: 73, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 73, Name: Vijay Kumar, Age: 52, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 74, Name: Ravi Iyer, Age: 68, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 75, Name: Sita Kumar, Age: 3, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 76, Name: Neha Singh, Age: 9, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 77, Name: Lakshmi Singh, Age: 37, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 78, Name: Vijay Sharma, Age: 37, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 79, Name: Ravi Gupta, Age: 35, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 80, Name: Vijay Naidu, Age: 43, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 81, Name: Rahul Rao, Age: 65, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 82, Name: Ravi Iyer, Age: 90, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 83, Name: Sita Reddy, Age: 72, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 84, Name: Anita Gupta, Age: 39, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 85, Name: Ravi Rao, Age: 87, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 86, Name: Vijay Gupta, Age: 57, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 87, Name: Priya Singh, Age: 3, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 88, Name: Priya Rao, Age: 53, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 89, Name: Amit Kumar, Age: 85, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 90, Name: Ravi Naidu, Age: 13, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 91, Name: Amit Patel, Age: 51, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 92, Name: Rahul Gupta, Age: 13, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 93, Name: Priya Naidu, Age: 27, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 94, Name: Ravi Gupta, Age: 25, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 95, Name: Amit Iyer, Age: 15, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 96, Name: Amit Das, Age: 23, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 97, Name: Kiran Sharma, Age: 10, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 98, Name: Neha Patel, Age: 85, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 99, Name: Priya Singh, Age: 24, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 100, Name: Anita Iyer, Age: 52, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 101, Name: Lakshmi Rao, Age: 82, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 102, Name: Ravi Singh, Age: 51, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 103, Name: Neha Das, Age: 5, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 104, Name: Priya Singh, Age: 89, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 105, Name: Kiran Reddy, Age: 50, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 106, Name: Rahul Gupta, Age: 25, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 107, Name: Vijay Das, Age: 33, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 108, Name: Neha Das, Age: 36, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 109, Name: Anita Reddy, Age: 68, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 110, Name: Priya Reddy, Age: 49, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 111, Name: Ravi Rao, Age: 35, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 112, Name: Sita Patel, Age: 3, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 113, Name: Anita Rao, Age: 7, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 114, Name: Ravi Patel, Age: 66, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 115, Name: Amit Naidu, Age: 5, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 116, Name: Ravi Reddy, Age: 24, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 117, Name: Priya Gupta, Age: 24, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 118, Name: Sita Iyer, Age: 66, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 119, Name: Vijay Singh, Age: 77, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 120, Name: Priya Patel, Age: 30, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 121, Name: Neha Das, Age: 34, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 122, Name: Priya Iyer, Age: 66, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 123, Name: Priya Rao, Age: 1, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 124, Name: Lakshmi Das, Age: 55, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 125, Name: Kiran Singh, Age: 40, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 126, Name: Anita Sharma, Age: 54, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 127, Name: Neha Reddy, Age: 13, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 128, Name: Amit Kumar, Age: 58, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 129, Name: Sita Gupta, Age: 18, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 130, Name: Rahul Naidu, Age: 8, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 131, Name: Anita Kumar, Age: 82, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 132, Name: Anita Das, Age: 84, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 133, Name: Anita Patel, Age: 15, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 134, Name: Ravi Sharma, Age: 70, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 135, Name: Ravi Gupta, Age: 41, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 136, Name: Amit Reddy, Age: 64, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 137, Name: Neha Patel, Age: 86, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 138, Name: Rahul Sharma, Age: 56, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 139, Name: Rahul Singh, Age: 55, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 140, Name: Rahul Patel, Age: 86, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 141, Name: Priya Iyer, Age: 39, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 142, Name: Anita Reddy, Age: 33, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 143, Name: Kiran Sharma, Age: 57, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 144, Name: Neha Iyer, Age: 89, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 145, Name: Ravi Reddy, Age: 47, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 146, Name: Anita Iyer, Age: 89, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 147, Name: Vijay Das, Age: 40, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 148, Name: Anita Rao, Age: 65, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 149, Name: Rahul Rao, Age: 53, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 150, Name: Lakshmi Patel, Age: 73, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 151, Name: Sita Reddy, Age: 60, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 152, Name: Lakshmi Gupta, Age: 52, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 153, Name: Lakshmi Iyer, Age: 65, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 154, Name: Ravi Reddy, Age: 24, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 155, Name: Sita Singh, Age: 50, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 156, Name: Ravi Singh, Age: 64, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 157, Name: Rahul Naidu, Age: 7, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 158, Name: Rahul Kumar, Age: 64, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 159, Name: Amit Das, Age: 83, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 160, Name: Kiran Rao, Age: 55, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 161, Name: Anita Singh, Age: 69, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 162, Name: Sita Reddy, Age: 3, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 163, Name: Anita Rao, Age: 63, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 164, Name: Sita Singh, Age: 75, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 165, Name: Anita Patel, Age: 9, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 166, Name: Amit Das, Age: 50, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 167, Name: Anita Iyer, Age: 11, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 168, Name: Priya Kumar, Age: 84, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 169, Name: Rahul Gupta, Age: 57, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 170, Name: Rahul Singh, Age: 61, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 171, Name: Sita Das, Age: 46, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 172, Name: Lakshmi Kumar, Age: 80, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 173, Name: Kiran Patel, Age: 61, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 174, Name: Priya Gupta, Age: 9, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 175, Name: Vijay Sharma, Age: 71, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 176, Name: Neha Reddy, Age: 35, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 177, Name: Vijay Patel, Age: 73, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 178, Name: Lakshmi Naidu, Age: 36, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 179, Name: Lakshmi Singh, Age: 73, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 180, Name: Sita Rao, Age: 68, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 181, Name: Lakshmi Kumar, Age: 58, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 182, Name: Vijay Gupta, Age: 62, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 183, Name: Lakshmi Reddy, Age: 57, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 184, Name: Anita Das, Age: 4, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 185, Name: Kiran Patel, Age: 28, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 186, Name: Kiran Naidu, Age: 12, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 187, Name: Rahul Das, Age: 52, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 188, Name: Rahul Naidu, Age: 35, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 189, Name: Kiran Gupta, Age: 88, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 190, Name: Kiran Das, Age: 51, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 191, Name: Priya Iyer, Age: 89, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 192, Name: Lakshmi Patel, Age: 79, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 193, Name: Kiran Das, Age: 63, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 194, Name: Lakshmi Rao, Age: 78, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 195, Name: Sita Rao, Age: 25, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 196, Name: Amit Rao, Age: 79, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 197, Name: Vijay Iyer, Age: 26, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 198, Name: Vijay Kumar, Age: 84, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 199, Name: Amit Iyer, Age: 41, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 200, Name: Sita Gupta, Age: 53, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 201, Name: Vijay Sharma, Age: 67, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 202, Name: Amit Singh, Age: 52, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 203, Name: Lakshmi Rao, Age: 29, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 204, Name: Rahul Gupta, Age: 72, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 205, Name: Vijay Sharma, Age: 1, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 206, Name: Amit Rao, Age: 64, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 207, Name: Ravi Rao, Age: 57, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 208, Name: Rahul Singh, Age: 38, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 209, Name: Priya Iyer, Age: 48, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 210, Name: Ravi Gupta, Age: 15, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 211, Name: Ravi Naidu, Age: 49, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 212, Name: Rahul Gupta, Age: 45, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 213, Name: Rahul Patel, Age: 72, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 214, Name: Ravi Das, Age: 71, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 215, Name: Lakshmi Gupta, Age: 39, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 216, Name: Sita Gupta, Age: 2, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 217, Name: Rahul Kumar, Age: 17, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 218, Name: Sita Sharma, Age: 51, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 219, Name: Rahul Gupta, Age: 86, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 220, Name: Amit Singh, Age: 28, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 221, Name: Vijay Das, Age: 2, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 222, Name: Amit Iyer, Age: 16, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 223, Name: Priya Patel, Age: 20, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 224, Name: Neha Kumar, Age: 52, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 225, Name: Priya Rao, Age: 44, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 226, Name: Vijay Gupta, Age: 2, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 227, Name: Neha Sharma, Age: 41, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 228, Name: Sita Singh, Age: 16, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 229, Name: Ravi Patel, Age: 4, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 230, Name: Ravi Singh, Age: 79, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 231, Name: Priya Patel, Age: 6, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 232, Name: Amit Patel, Age: 22, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 233, Name: Neha Das, Age: 55, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 234, Name: Sita Reddy, Age: 40, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 235, Name: Kiran Singh, Age: 26, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 236, Name: Lakshmi Singh, Age: 27, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 237, Name: Vijay Naidu, Age: 70, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 238, Name: Rahul Patel, Age: 59, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 239, Name: Rahul Rao, Age: 6, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 240, Name: Priya Sharma, Age: 69, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 241, Name: Neha Kumar, Age: 41, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 242, Name: Kiran Singh, Age: 85, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 243, Name: Vijay Sharma, Age: 30, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 244, Name: Ravi Singh, Age: 16, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 245, Name: Priya Reddy, Age: 26, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 246, Name: Rahul Naidu, Age: 1, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 247, Name: Rahul Reddy, Age: 50, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 248, Name: Kiran Das, Age: 79, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 249, Name: Lakshmi Iyer, Age: 23, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 250, Name: Priya Kumar, Age: 6, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 251, Name: Sita Kumar, Age: 50, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 252, Name: Priya Reddy, Age: 54, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 253, Name: Lakshmi Kumar, Age: 7, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 254, Name: Anita Naidu, Age: 57, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 255, Name: Vijay Reddy, Age: 50, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 256, Name: Lakshmi Das, Age: 83, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 257, Name: Sita Iyer, Age: 47, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 258, Name: Neha Patel, Age: 22, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 259, Name: Vijay Rao, Age: 81, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 260, Name: Rahul Rao, Age: 66, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 261, Name: Lakshmi Das, Age: 41, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 262, Name: Ravi Kumar, Age: 26, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 263, Name: Ravi Kumar, Age: 75, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 264, Name: Lakshmi Gupta, Age: 31, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 265, Name: Priya Reddy, Age: 23, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 266, Name: Amit Reddy, Age: 48, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 267, Name: Kiran Naidu, Age: 61, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 268, Name: Neha Patel, Age: 79, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 269, Name: Priya Das, Age: 26, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 270, Name: Kiran Kumar, Age: 39, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 271, Name: Rahul Das, Age: 11, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 272, Name: Anita Gupta, Age: 6, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 273, Name: Lakshmi Gupta, Age: 90, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 274, Name: Lakshmi Singh, Age: 52, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 275, Name: Vijay Kumar, Age: 57, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 276, Name: Amit Kumar, Age: 60, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 277, Name: Sita Singh, Age: 5, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 278, Name: Kiran Sharma, Age: 6, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 279, Name: Ravi Singh, Age: 18, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 280, Name: Kiran Naidu, Age: 6, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 281, Name: Amit Das, Age: 4, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 282, Name: Priya Gupta, Age: 25, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 283, Name: Sita Iyer, Age: 20, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 284, Name: Rahul Singh, Age: 41, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 285, Name: Priya Iyer, Age: 42, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 286, Name: Kiran Patel, Age: 35, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 287, Name: Anita Iyer, Age: 18, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 288, Name: Vijay Rao, Age: 74, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 289, Name: Vijay Sharma, Age: 37, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 290, Name: Rahul Naidu, Age: 57, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 291, Name: Priya Kumar, Age: 9, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 292, Name: Neha Gupta, Age: 79, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 293, Name: Vijay Gupta, Age: 12, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 294, Name: Priya Patel, Age: 64, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 295, Name: Sita Singh, Age: 86, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 296, Name: Lakshmi Gupta, Age: 72, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 297, Name: Amit Singh, Age: 6, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 298, Name: Amit Sharma, Age: 41, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 299, Name: Anita Reddy, Age: 27, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 300, Name: Vijay Sharma, Age: 59, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 301, Name: Priya Iyer, Age: 8, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 302, Name: Vijay Reddy, Age: 77, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 303, Name: Ravi Kumar, Age: 1, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 304, Name: Rahul Patel, Age: 47, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 305, Name: Sita Reddy, Age: 32, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 306, Name: Vijay Iyer, Age: 86, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 307, Name: Anita Rao, Age: 45, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 308, Name: Lakshmi Sharma, Age: 49, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 309, Name: Vijay Rao, Age: 64, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 310, Name: Anita Reddy, Age: 64, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 311, Name: Vijay Singh, Age: 24, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 312, Name: Kiran Kumar, Age: 38, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 313, Name: Lakshmi Gupta, Age: 6, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 314, Name: Lakshmi Sharma, Age: 6, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 315, Name: Priya Das, Age: 20, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 316, Name: Lakshmi Patel, Age: 40, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 317, Name: Kiran Iyer, Age: 83, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 318, Name: Kiran Naidu, Age: 19, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 319, Name: Vijay Naidu, Age: 3, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 320, Name: Ravi Sharma, Age: 22, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 321, Name: Sita Gupta, Age: 4, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 322, Name: Priya Kumar, Age: 14, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 323, Name: Priya Das, Age: 88, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 324, Name: Neha Das, Age: 11, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 325, Name: Vijay Reddy, Age: 75, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 326, Name: Rahul Kumar, Age: 18, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 327, Name: Sita Gupta, Age: 68, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 328, Name: Amit Iyer, Age: 42, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 329, Name: Kiran Rao, Age: 82, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 330, Name: Neha Iyer, Age: 36, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 331, Name: Vijay Kumar, Age: 46, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 332, Name: Lakshmi Patel, Age: 3, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 333, Name: Kiran Das, Age: 87, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 334, Name: Amit Singh, Age: 89, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 335, Name: Ravi Sharma, Age: 82, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 336, Name: Neha Iyer, Age: 50, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 337, Name: Rahul Naidu, Age: 82, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 338, Name: Amit Iyer, Age: 6, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 339, Name: Vijay Sharma, Age: 66, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 340, Name: Priya Gupta, Age: 41, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 341, Name: Sita Gupta, Age: 85, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 342, Name: Rahul Iyer, Age: 37, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 343, Name: Neha Sharma, Age: 77, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 344, Name: Rahul Sharma, Age: 63, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 345, Name: Kiran Rao, Age: 34, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 346, Name: Lakshmi Singh, Age: 64, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 347, Name: Vijay Reddy, Age: 56, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 348, Name: Lakshmi Patel, Age: 35, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 349, Name: Neha Gupta, Age: 66, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 350, Name: Sita Kumar, Age: 55, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 351, Name: Amit Sharma, Age: 83, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 352, Name: Neha Das, Age: 30, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 353, Name: Kiran Sharma, Age: 58, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 354, Name: Vijay Das, Age: 60, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 355, Name: Priya Gupta, Age: 28, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 356, Name: Rahul Kumar, Age: 9, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 357, Name: Kiran Gupta, Age: 64, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 358, Name: Neha Rao, Age: 63, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 359, Name: Ravi Kumar, Age: 87, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 360, Name: Kiran Singh, Age: 81, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 361, Name: Neha Sharma, Age: 34, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 362, Name: Rahul Singh, Age: 22, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 363, Name: Kiran Gupta, Age: 2, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 364, Name: Anita Kumar, Age: 52, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 365, Name: Rahul Das, Age: 25, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 366, Name: Ravi Das, Age: 35, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 367, Name: Sita Patel, Age: 14, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 368, Name: Vijay Kumar, Age: 61, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 369, Name: Anita Kumar, Age: 60, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 370, Name: Anita Naidu, Age: 29, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 371, Name: Neha Patel, Age: 76, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 372, Name: Neha Rao, Age: 48, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 373, Name: Sita Kumar, Age: 44, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 374, Name: Priya Iyer, Age: 12, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 375, Name: Rahul Naidu, Age: 18, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 376, Name: Sita Singh, Age: 80, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 377, Name: Kiran Sharma, Age: 29, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 378, Name: Vijay Iyer, Age: 31, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 379, Name: Rahul Rao, Age: 12, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 380, Name: Amit Gupta, Age: 1, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 381, Name: Rahul Patel, Age: 22, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 382, Name: Kiran Gupta, Age: 90, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 383, Name: Anita Kumar, Age: 28, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 384, Name: Rahul Iyer, Age: 62, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 385, Name: Anita Singh, Age: 27, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 386, Name: Sita Iyer, Age: 24, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 387, Name: Priya Sharma, Age: 73, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 388, Name: Neha Das, Age: 38, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 389, Name: Vijay Das, Age: 56, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 390, Name: Lakshmi Reddy, Age: 79, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 391, Name: Kiran Naidu, Age: 19, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 392, Name: Lakshmi Singh, Age: 35, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 393, Name: Lakshmi Kumar, Age: 4, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 394, Name: Lakshmi Reddy, Age: 61, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 395, Name: Kiran Singh, Age: 6, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 396, Name: Lakshmi Gupta, Age: 64, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 397, Name: Rahul Iyer, Age: 44, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 398, Name: Kiran Das, Age: 3, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 399, Name: Vijay Naidu, Age: 58, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 400, Name: Vijay Gupta, Age: 25, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 401, Name: Kiran Sharma, Age: 6, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 402, Name: Ravi Gupta, Age: 35, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 403, Name: Anita Das, Age: 30, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 404, Name: Neha Singh, Age: 22, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 405, Name: Lakshmi Rao, Age: 4, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 406, Name: Lakshmi Sharma, Age: 24, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 407, Name: Anita Kumar, Age: 78, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 408, Name: Lakshmi Sharma, Age: 73, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 409, Name: Rahul Singh, Age: 75, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 410, Name: Kiran Iyer, Age: 20, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 411, Name: Vijay Iyer, Age: 75, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 412, Name: Anita Patel, Age: 81, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 413, Name: Ravi Iyer, Age: 11, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 414, Name: Ravi Das, Age: 87, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 415, Name: Ravi Patel, Age: 46, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 416, Name: Ravi Das, Age: 69, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 417, Name: Kiran Rao, Age: 83, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 418, Name: Kiran Sharma, Age: 18, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 419, Name: Priya Patel, Age: 19, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 420, Name: Ravi Rao, Age: 74, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 421, Name: Kiran Iyer, Age: 54, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 422, Name: Rahul Gupta, Age: 69, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 423, Name: Vijay Gupta, Age: 61, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 424, Name: Vijay Naidu, Age: 88, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 425, Name: Anita Das, Age: 10, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 426, Name: Vijay Reddy, Age: 10, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 427, Name: Amit Sharma, Age: 14, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 428, Name: Priya Gupta, Age: 5, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 429, Name: Rahul Das, Age: 10, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 430, Name: Kiran Reddy, Age: 58, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 431, Name: Rahul Kumar, Age: 83, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 432, Name: Sita Das, Age: 88, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 433, Name: Sita Iyer, Age: 27, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 434, Name: Ravi Iyer, Age: 77, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 435, Name: Kiran Gupta, Age: 90, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 436, Name: Ravi Sharma, Age: 47, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 437, Name: Anita Sharma, Age: 49, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 438, Name: Ravi Naidu, Age: 80, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 439, Name: Anita Patel, Age: 29, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 440, Name: Kiran Rao, Age: 12, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 441, Name: Amit Rao, Age: 52, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 442, Name: Neha Naidu, Age: 29, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 443, Name: Vijay Rao, Age: 73, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 444, Name: Ravi Reddy, Age: 28, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 445, Name: Neha Reddy, Age: 85, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 446, Name: Kiran Kumar, Age: 31, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 447, Name: Anita Patel, Age: 81, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 448, Name: Priya Sharma, Age: 4, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 449, Name: Kiran Singh, Age: 90, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 450, Name: Lakshmi Singh, Age: 69, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 451, Name: Ravi Singh, Age: 86, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 452, Name: Lakshmi Rao, Age: 52, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 453, Name: Ravi Sharma, Age: 90, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 454, Name: Ravi Rao, Age: 88, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 455, Name: Sita Reddy, Age: 30, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 456, Name: Priya Rao, Age: 55, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 457, Name: Rahul Singh, Age: 29, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 458, Name: Priya Iyer, Age: 7, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 459, Name: Lakshmi Singh, Age: 78, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 460, Name: Ravi Singh, Age: 54, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 461, Name: Neha Das, Age: 84, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 462, Name: Lakshmi Iyer, Age: 85, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 463, Name: Kiran Singh, Age: 13, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 464, Name: Priya Das, Age: 13, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 465, Name: Lakshmi Patel, Age: 41, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 466, Name: Amit Das, Age: 25, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 467, Name: Rahul Sharma, Age: 24, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 468, Name: Rahul Sharma, Age: 85, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 469, Name: Priya Gupta, Age: 84, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 470, Name: Sita Iyer, Age: 30, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 471, Name: Anita Reddy, Age: 55, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 472, Name: Amit Sharma, Age: 42, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 473, Name: Vijay Reddy, Age: 70, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 474, Name: Vijay Reddy, Age: 67, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 475, Name: Anita Naidu, Age: 10, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 476, Name: Amit Gupta, Age: 84, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 477, Name: Ravi Iyer, Age: 38, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 478, Name: Priya Kumar, Age: 27, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 479, Name: Rahul Patel, Age: 21, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 480, Name: Anita Iyer, Age: 68, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 481, Name: Kiran Singh, Age: 38, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 482, Name: Anita Patel, Age: 4, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 483, Name: Neha Iyer, Age: 25, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 484, Name: Rahul Singh, Age: 30, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 485, Name: Lakshmi Das, Age: 61, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 486, Name: Vijay Gupta, Age: 40, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 487, Name: Kiran Kumar, Age: 9, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 488, Name: Sita Kumar, Age: 69, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 489, Name: Amit Reddy, Age: 67, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 490, Name: Neha Sharma, Age: 62, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 491, Name: Sita Patel, Age: 78, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 492, Name: Anita Reddy, Age: 80, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 493, Name: Amit Das, Age: 49, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 494, Name: Amit Patel, Age: 79, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 495, Name: Ravi Patel, Age: 41, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 496, Name: Lakshmi Iyer, Age: 32, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 497, Name: Priya Singh, Age: 46, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 498, Name: Priya Kumar, Age: 14, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 499, Name: Priya Gupta, Age: 64, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 500, Name: Anita Iyer, Age: 6, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 501, Name: Lakshmi Sharma, Age: 11, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 502, Name: Rahul Rao, Age: 75, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 503, Name: Rahul Iyer, Age: 19, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 504, Name: Vijay Rao, Age: 20, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 505, Name: Vijay Sharma, Age: 9, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 506, Name: Ravi Rao, Age: 5, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 507, Name: Ravi Singh, Age: 54, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 508, Name: Sita Naidu, Age: 34, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 509, Name: Sita Iyer, Age: 16, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 510, Name: Ravi Gupta, Age: 25, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 511, Name: Ravi Das, Age: 82, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 512, Name: Neha Iyer, Age: 64, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 513, Name: Priya Kumar, Age: 60, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 514, Name: Neha Iyer, Age: 45, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 515, Name: Rahul Das, Age: 89, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 516, Name: Vijay Reddy, Age: 30, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 517, Name: Ravi Naidu, Age: 49, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 518, Name: Neha Gupta, Age: 37, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 519, Name: Neha Naidu, Age: 74, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 520, Name: Amit Singh, Age: 31, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 521, Name: Lakshmi Rao, Age: 46, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 522, Name: Priya Gupta, Age: 83, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 523, Name: Ravi Das, Age: 56, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 524, Name: Anita Naidu, Age: 67, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 525, Name: Lakshmi Gupta, Age: 38, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 526, Name: Anita Kumar, Age: 61, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 527, Name: Anita Singh, Age: 58, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 528, Name: Priya Naidu, Age: 43, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 529, Name: Rahul Reddy, Age: 24, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 530, Name: Kiran Patel, Age: 85, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 531, Name: Ravi Das, Age: 1, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 532, Name: Vijay Gupta, Age: 6, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 533, Name: Amit Reddy, Age: 10, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 534, Name: Ravi Naidu, Age: 4, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 535, Name: Vijay Iyer, Age: 44, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 536, Name: Amit Sharma, Age: 10, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 537, Name: Priya Rao, Age: 78, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 538, Name: Sita Singh, Age: 39, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 539, Name: Lakshmi Patel, Age: 47, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 540, Name: Priya Reddy, Age: 13, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 541, Name: Lakshmi Rao, Age: 4, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 542, Name: Sita Patel, Age: 7, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 543, Name: Amit Singh, Age: 28, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 544, Name: Anita Iyer, Age: 53, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 545, Name: Kiran Naidu, Age: 5, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 546, Name: Rahul Iyer, Age: 39, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 547, Name: Sita Rao, Age: 54, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 548, Name: Rahul Sharma, Age: 88, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 549, Name: Lakshmi Rao, Age: 40, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 550, Name: Kiran Naidu, Age: 51, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 551, Name: Ravi Patel, Age: 70, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 552, Name: Kiran Reddy, Age: 57, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 553, Name: Rahul Das, Age: 17, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 554, Name: Sita Kumar, Age: 83, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 555, Name: Sita Patel, Age: 58, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 556, Name: Vijay Sharma, Age: 32, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 557, Name: Anita Patel, Age: 24, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 558, Name: Neha Sharma, Age: 36, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 559, Name: Amit Iyer, Age: 8, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 560, Name: Anita Rao, Age: 4, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 561, Name: Kiran Gupta, Age: 88, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 562, Name: Rahul Naidu, Age: 31, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 563, Name: Ravi Singh, Age: 42, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 564, Name: Kiran Reddy, Age: 42, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 565, Name: Neha Sharma, Age: 28, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 566, Name: Priya Patel, Age: 77, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 567, Name: Neha Patel, Age: 31, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 568, Name: Rahul Rao, Age: 57, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 569, Name: Neha Singh, Age: 26, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 570, Name: Ravi Patel, Age: 38, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 571, Name: Lakshmi Singh, Age: 5, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 572, Name: Sita Reddy, Age: 31, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 573, Name: Anita Gupta, Age: 81, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 574, Name: Vijay Reddy, Age: 2, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 575, Name: Anita Gupta, Age: 63, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 576, Name: Kiran Patel, Age: 70, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 577, Name: Lakshmi Patel, Age: 75, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 578, Name: Neha Iyer, Age: 67, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 579, Name: Amit Das, Age: 78, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 580, Name: Sita Naidu, Age: 5, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 581, Name: Rahul Singh, Age: 10, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 582, Name: Ravi Singh, Age: 33, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 583, Name: Sita Naidu, Age: 57, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 584, Name: Amit Reddy, Age: 68, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 585, Name: Priya Das, Age: 44, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 586, Name: Amit Kumar, Age: 11, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 587, Name: Kiran Singh, Age: 36, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 588, Name: Amit Singh, Age: 19, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 589, Name: Ravi Sharma, Age: 81, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 590, Name: Amit Reddy, Age: 28, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 591, Name: Lakshmi Rao, Age: 81, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 592, Name: Kiran Patel, Age: 77, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 593, Name: Amit Naidu, Age: 37, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 594, Name: Ravi Patel, Age: 67, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 595, Name: Lakshmi Reddy, Age: 5, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 596, Name: Anita Kumar, Age: 57, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 597, Name: Rahul Naidu, Age: 72, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 598, Name: Amit Das, Age: 14, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 599, Name: Vijay Kumar, Age: 24, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 600, Name: Ravi Patel, Age: 75, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 601, Name: Amit Sharma, Age: 7, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 602, Name: Sita Iyer, Age: 90, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 603, Name: Amit Rao, Age: 42, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 604, Name: Kiran Reddy, Age: 78, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 605, Name: Neha Das, Age: 40, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 606, Name: Priya Kumar, Age: 58, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 607, Name: Priya Sharma, Age: 66, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 608, Name: Lakshmi Das, Age: 83, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 609, Name: Sita Patel, Age: 60, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 610, Name: Sita Das, Age: 61, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 611, Name: Kiran Gupta, Age: 80, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 612, Name: Lakshmi Kumar, Age: 16, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 613, Name: Sita Gupta, Age: 25, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 614, Name: Vijay Reddy, Age: 2, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 615, Name: Anita Rao, Age: 49, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 616, Name: Anita Singh, Age: 11, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 617, Name: Sita Kumar, Age: 81, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 618, Name: Sita Naidu, Age: 90, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 619, Name: Amit Iyer, Age: 58, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 620, Name: Vijay Rao, Age: 21, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 621, Name: Anita Singh, Age: 27, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 622, Name: Sita Singh, Age: 36, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 623, Name: Vijay Rao, Age: 8, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 624, Name: Ravi Kumar, Age: 39, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 625, Name: Kiran Kumar, Age: 21, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 626, Name: Vijay Rao, Age: 86, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 627, Name: Rahul Reddy, Age: 27, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 628, Name: Kiran Iyer, Age: 76, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 629, Name: Lakshmi Iyer, Age: 85, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 630, Name: Priya Rao, Age: 21, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 631, Name: Ravi Das, Age: 48, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 632, Name: Sita Kumar, Age: 1, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 633, Name: Anita Gupta, Age: 81, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 634, Name: Rahul Reddy, Age: 66, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 635, Name: Ravi Naidu, Age: 74, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 636, Name: Amit Reddy, Age: 20, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 637, Name: Vijay Iyer, Age: 87, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 638, Name: Sita Gupta, Age: 51, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 639, Name: Ravi Reddy, Age: 2, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 640, Name: Sita Kumar, Age: 82, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 641, Name: Anita Das, Age: 29, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 642, Name: Priya Das, Age: 51, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 643, Name: Neha Iyer, Age: 17, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 644, Name: Sita Reddy, Age: 59, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 645, Name: Amit Naidu, Age: 85, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 646, Name: Lakshmi Kumar, Age: 90, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 647, Name: Amit Naidu, Age: 34, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 648, Name: Priya Patel, Age: 6, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 649, Name: Rahul Das, Age: 88, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 650, Name: Ravi Kumar, Age: 26, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 651, Name: Ravi Singh, Age: 47, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 652, Name: Lakshmi Rao, Age: 78, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 653, Name: Ravi Reddy, Age: 80, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 654, Name: Ravi Sharma, Age: 48, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 655, Name: Anita Gupta, Age: 31, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 656, Name: Anita Reddy, Age: 56, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 657, Name: Rahul Iyer, Age: 83, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 658, Name: Lakshmi Rao, Age: 17, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 659, Name: Ravi Rao, Age: 86, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 660, Name: Lakshmi Reddy, Age: 31, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 661, Name: Vijay Naidu, Age: 71, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 662, Name: Priya Naidu, Age: 18, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 663, Name: Neha Gupta, Age: 48, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 664, Name: Priya Rao, Age: 64, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 665, Name: Amit Rao, Age: 51, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 666, Name: Sita Gupta, Age: 65, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 667, Name: Vijay Naidu, Age: 88, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 668, Name: Lakshmi Rao, Age: 37, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 669, Name: Sita Rao, Age: 70, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 670, Name: Sita Iyer, Age: 75, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 671, Name: Rahul Gupta, Age: 61, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 672, Name: Amit Sharma, Age: 10, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 673, Name: Amit Patel, Age: 68, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 674, Name: Vijay Rao, Age: 64, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 675, Name: Vijay Iyer, Age: 37, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 676, Name: Lakshmi Patel, Age: 52, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 677, Name: Amit Singh, Age: 87, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 678, Name: Anita Kumar, Age: 27, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 679, Name: Amit Iyer, Age: 51, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 680, Name: Sita Patel, Age: 13, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 681, Name: Priya Das, Age: 24, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 682, Name: Neha Naidu, Age: 41, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 683, Name: Ravi Sharma, Age: 10, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 684, Name: Lakshmi Kumar, Age: 62, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 685, Name: Sita Sharma, Age: 19, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 686, Name: Sita Kumar, Age: 39, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 687, Name: Vijay Rao, Age: 83, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 688, Name: Rahul Iyer, Age: 6, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 689, Name: Rahul Gupta, Age: 25, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 690, Name: Kiran Singh, Age: 47, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 691, Name: Amit Singh, Age: 77, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 692, Name: Amit Reddy, Age: 35, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 693, Name: Priya Sharma, Age: 13, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 694, Name: Anita Kumar, Age: 20, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 695, Name: Anita Patel, Age: 40, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 696, Name: Lakshmi Singh, Age: 45, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 697, Name: Vijay Kumar, Age: 41, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 698, Name: Anita Gupta, Age: 72, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 699, Name: Priya Singh, Age: 79, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 700, Name: Neha Patel, Age: 74, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 701, Name: Sita Iyer, Age: 6, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 702, Name: Sita Rao, Age: 64, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 703, Name: Vijay Gupta, Age: 12, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 704, Name: Amit Rao, Age: 16, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 705, Name: Lakshmi Naidu, Age: 86, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 706, Name: Neha Reddy, Age: 67, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 707, Name: Amit Singh, Age: 12, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 708, Name: Kiran Naidu, Age: 6, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 709, Name: Amit Kumar, Age: 42, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 710, Name: Anita Das, Age: 50, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 711, Name: Rahul Naidu, Age: 29, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 712, Name: Amit Singh, Age: 29, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 713, Name: Kiran Rao, Age: 17, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 714, Name: Lakshmi Sharma, Age: 13, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 715, Name: Vijay Iyer, Age: 35, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 716, Name: Vijay Iyer, Age: 64, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 717, Name: Anita Sharma, Age: 69, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 718, Name: Priya Patel, Age: 26, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 719, Name: Lakshmi Rao, Age: 80, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 720, Name: Anita Iyer, Age: 38, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 721, Name: Vijay Patel, Age: 48, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 722, Name: Vijay Gupta, Age: 21, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 723, Name: Ravi Sharma, Age: 64, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 724, Name: Priya Das, Age: 55, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 725, Name: Sita Gupta, Age: 61, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 726, Name: Lakshmi Kumar, Age: 67, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 727, Name: Priya Kumar, Age: 74, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 728, Name: Priya Iyer, Age: 86, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 729, Name: Rahul Patel, Age: 5, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 730, Name: Amit Sharma, Age: 33, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 731, Name: Neha Patel, Age: 61, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 732, Name: Lakshmi Reddy, Age: 42, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 733, Name: Sita Patel, Age: 16, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 734, Name: Anita Rao, Age: 44, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 735, Name: Rahul Rao, Age: 5, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 736, Name: Priya Patel, Age: 16, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 737, Name: Kiran Iyer, Age: 22, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 738, Name: Ravi Iyer, Age: 61, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 739, Name: Priya Rao, Age: 10, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 740, Name: Vijay Iyer, Age: 90, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 741, Name: Priya Reddy, Age: 77, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 742, Name: Neha Gupta, Age: 23, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 743, Name: Anita Singh, Age: 12, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 744, Name: Lakshmi Naidu, Age: 58, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 745, Name: Anita Sharma, Age: 68, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 746, Name: Vijay Gupta, Age: 11, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 747, Name: Neha Patel, Age: 67, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 748, Name: Ravi Gupta, Age: 72, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 749, Name: Anita Kumar, Age: 81, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 750, Name: Ravi Rao, Age: 72, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 751, Name: Anita Iyer, Age: 44, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 752, Name: Sita Kumar, Age: 49, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 753, Name: Rahul Sharma, Age: 26, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 754, Name: Ravi Singh, Age: 48, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 755, Name: Kiran Sharma, Age: 31, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 756, Name: Sita Naidu, Age: 8, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 757, Name: Sita Sharma, Age: 77, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 758, Name: Lakshmi Sharma, Age: 40, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 759, Name: Neha Singh, Age: 55, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 760, Name: Priya Rao, Age: 13, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 761, Name: Neha Singh, Age: 5, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 762, Name: Vijay Das, Age: 57, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 763, Name: Rahul Singh, Age: 61, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 764, Name: Lakshmi Gupta, Age: 19, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 765, Name: Neha Iyer, Age: 62, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 766, Name: Priya Naidu, Age: 51, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 767, Name: Amit Gupta, Age: 42, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 768, Name: Kiran Singh, Age: 9, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 769, Name: Rahul Das, Age: 44, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 770, Name: Priya Rao, Age: 58, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 771, Name: Kiran Naidu, Age: 26, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 772, Name: Lakshmi Sharma, Age: 65, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 773, Name: Priya Singh, Age: 21, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 774, Name: Neha Reddy, Age: 24, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 775, Name: Kiran Sharma, Age: 3, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 776, Name: Lakshmi Das, Age: 89, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 777, Name: Ravi Iyer, Age: 21, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 778, Name: Sita Singh, Age: 5, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 779, Name: Sita Kumar, Age: 37, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 780, Name: Rahul Naidu, Age: 4, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 781, Name: Ravi Singh, Age: 50, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 782, Name: Neha Sharma, Age: 17, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 783, Name: Neha Patel, Age: 47, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 784, Name: Kiran Gupta, Age: 36, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 785, Name: Vijay Iyer, Age: 81, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 786, Name: Lakshmi Reddy, Age: 73, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 787, Name: Priya Iyer, Age: 61, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 788, Name: Rahul Naidu, Age: 86, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 789, Name: Sita Iyer, Age: 58, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 790, Name: Rahul Naidu, Age: 81, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 791, Name: Kiran Patel, Age: 11, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 792, Name: Kiran Iyer, Age: 16, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 793, Name: Ravi Reddy, Age: 33, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 794, Name: Kiran Patel, Age: 40, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 795, Name: Amit Reddy, Age: 17, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 796, Name: Rahul Patel, Age: 85, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 797, Name: Sita Gupta, Age: 50, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 798, Name: Kiran Naidu, Age: 66, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 799, Name: Priya Singh, Age: 36, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 800, Name: Sita Rao, Age: 46, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 801, Name: Sita Rao, Age: 74, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 802, Name: Ravi Reddy, Age: 26, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 803, Name: Vijay Kumar, Age: 43, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 804, Name: Priya Naidu, Age: 34, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 805, Name: Lakshmi Gupta, Age: 63, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 806, Name: Anita Rao, Age: 55, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 807, Name: Vijay Gupta, Age: 78, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 808, Name: Amit Kumar, Age: 53, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 809, Name: Amit Patel, Age: 53, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 810, Name: Neha Iyer, Age: 49, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 811, Name: Sita Iyer, Age: 27, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 812, Name: Ravi Sharma, Age: 90, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 813, Name: Vijay Iyer, Age: 1, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 814, Name: Vijay Das, Age: 17, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 815, Name: Neha Das, Age: 68, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 816, Name: Kiran Rao, Age: 21, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 817, Name: Rahul Naidu, Age: 82, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 818, Name: Priya Sharma, Age: 56, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 819, Name: Kiran Patel, Age: 71, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 820, Name: Rahul Sharma, Age: 31, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 821, Name: Priya Kumar, Age: 43, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 822, Name: Vijay Das, Age: 1, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 823, Name: Ravi Iyer, Age: 58, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 824, Name: Lakshmi Singh, Age: 90, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 825, Name: Sita Das, Age: 65, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 826, Name: Anita Gupta, Age: 43, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 827, Name: Sita Singh, Age: 8, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 828, Name: Amit Gupta, Age: 65, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 829, Name: Kiran Sharma, Age: 60, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 830, Name: Anita Gupta, Age: 63, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 831, Name: Vijay Das, Age: 42, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 832, Name: Amit Patel, Age: 5, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 833, Name: Ravi Gupta, Age: 33, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 834, Name: Lakshmi Sharma, Age: 46, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 835, Name: Priya Gupta, Age: 23, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 836, Name: Neha Rao, Age: 47, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 837, Name: Lakshmi Kumar, Age: 13, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 838, Name: Vijay Singh, Age: 73, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 839, Name: Sita Patel, Age: 8, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 840, Name: Sita Iyer, Age: 49, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 841, Name: Amit Sharma, Age: 52, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 842, Name: Priya Rao, Age: 54, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 843, Name: Kiran Rao, Age: 49, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 844, Name: Rahul Iyer, Age: 64, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 845, Name: Ravi Singh, Age: 10, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 846, Name: Rahul Patel, Age: 56, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 847, Name: Lakshmi Das, Age: 18, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 848, Name: Lakshmi Kumar, Age: 84, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 849, Name: Kiran Gupta, Age: 83, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 850, Name: Rahul Rao, Age: 11, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 851, Name: Lakshmi Iyer, Age: 69, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 852, Name: Amit Naidu, Age: 55, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 853, Name: Kiran Sharma, Age: 12, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 854, Name: Neha Kumar, Age: 42, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 855, Name: Amit Singh, Age: 17, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 856, Name: Lakshmi Kumar, Age: 52, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 857, Name: Anita Singh, Age: 69, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 858, Name: Priya Gupta, Age: 73, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 859, Name: Sita Patel, Age: 39, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 860, Name: Anita Das, Age: 82, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 861, Name: Sita Rao, Age: 11, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 862, Name: Anita Rao, Age: 78, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 863, Name: Neha Patel, Age: 51, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 864, Name: Priya Rao, Age: 37, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 865, Name: Sita Iyer, Age: 90, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 866, Name: Priya Patel, Age: 2, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 867, Name: Lakshmi Iyer, Age: 49, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 868, Name: Rahul Naidu, Age: 17, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 869, Name: Anita Das, Age: 83, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 870, Name: Neha Naidu, Age: 77, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 871, Name: Amit Das, Age: 86, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 872, Name: Sita Das, Age: 39, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 873, Name: Anita Gupta, Age: 42, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 874, Name: Anita Reddy, Age: 9, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 875, Name: Ravi Sharma, Age: 58, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 876, Name: Kiran Kumar, Age: 59, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 877, Name: Priya Rao, Age: 77, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 878, Name: Rahul Gupta, Age: 53, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 879, Name: Lakshmi Reddy, Age: 3, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 880, Name: Vijay Gupta, Age: 40, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 881, Name: Vijay Rao, Age: 39, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 882, Name: Vijay Naidu, Age: 44, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 883, Name: Lakshmi Iyer, Age: 16, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 884, Name: Ravi Gupta, Age: 49, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 885, Name: Anita Gupta, Age: 12, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 886, Name: Rahul Das, Age: 61, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 887, Name: Rahul Reddy, Age: 60, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 888, Name: Kiran Gupta, Age: 17, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 889, Name: Vijay Sharma, Age: 7, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 890, Name: Amit Singh, Age: 66, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 891, Name: Neha Das, Age: 59, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 892, Name: Vijay Das, Age: 22, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 893, Name: Vijay Rao, Age: 75, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 894, Name: Sita Singh, Age: 60, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 895, Name: Ravi Rao, Age: 25, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 896, Name: Vijay Kumar, Age: 69, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 897, Name: Sita Naidu, Age: 36, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 898, Name: Lakshmi Das, Age: 47, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 899, Name: Lakshmi Das, Age: 71, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 900, Name: Neha Iyer, Age: 45, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 901, Name: Sita Iyer, Age: 76, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 902, Name: Sita Patel, Age: 25, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 903, Name: Sita Reddy, Age: 68, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 904, Name: Ravi Sharma, Age: 11, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 905, Name: Kiran Patel, Age: 58, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 906, Name: Sita Singh, Age: 62, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 907, Name: Kiran Kumar, Age: 19, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 908, Name: Sita Singh, Age: 30, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 909, Name: Rahul Naidu, Age: 85, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 910, Name: Amit Singh, Age: 74, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 911, Name: Rahul Das, Age: 25, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 912, Name: Neha Gupta, Age: 41, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 913, Name: Anita Gupta, Age: 35, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 914, Name: Neha Kumar, Age: 60, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 915, Name: Ravi Kumar, Age: 89, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 916, Name: Lakshmi Iyer, Age: 25, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 917, Name: Amit Patel, Age: 15, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 918, Name: Amit Gupta, Age: 84, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 919, Name: Anita Sharma, Age: 81, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 920, Name: Ravi Patel, Age: 7, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 921, Name: Priya Rao, Age: 76, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 922, Name: Priya Kumar, Age: 53, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 923, Name: Rahul Gupta, Age: 48, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 924, Name: Vijay Patel, Age: 19, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 925, Name: Neha Gupta, Age: 57, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 926, Name: Kiran Das, Age: 20, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 927, Name: Vijay Rao, Age: 75, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 928, Name: Neha Reddy, Age: 18, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 929, Name: Amit Das, Age: 17, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 930, Name: Anita Kumar, Age: 13, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 931, Name: Neha Gupta, Age: 54, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 932, Name: Priya Singh, Age: 79, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 933, Name: Vijay Gupta, Age: 46, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 934, Name: Kiran Gupta, Age: 8, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 935, Name: Anita Rao, Age: 19, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 936, Name: Anita Rao, Age: 25, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 937, Name: Lakshmi Sharma, Age: 60, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 938, Name: Kiran Sharma, Age: 53, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 939, Name: Kiran Kumar, Age: 70, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 940, Name: Anita Gupta, Age: 25, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 941, Name: Vijay Das, Age: 6, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 942, Name: Lakshmi Rao, Age: 58, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 943, Name: Lakshmi Sharma, Age: 69, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 944, Name: Sita Naidu, Age: 75, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 945, Name: Vijay Naidu, Age: 66, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 946, Name: Sita Patel, Age: 60, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 947, Name: Ravi Sharma, Age: 22, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 948, Name: Priya Naidu, Age: 49, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 949, Name: Lakshmi Reddy, Age: 42, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 950, Name: Ravi Patel, Age: 37, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 951, Name: Kiran Iyer, Age: 85, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 952, Name: Sita Singh, Age: 45, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 953, Name: Rahul Patel, Age: 80, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 954, Name: Sita Sharma, Age: 79, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 955, Name: Lakshmi Kumar, Age: 2, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 956, Name: Lakshmi Iyer, Age: 8, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 957, Name: Vijay Gupta, Age: 82, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 958, Name: Amit Gupta, Age: 74, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 959, Name: Amit Naidu, Age: 67, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 960, Name: Ravi Das, Age: 50, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 961, Name: Ravi Iyer, Age: 68, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 962, Name: Lakshmi Naidu, Age: 35, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 963, Name: Lakshmi Gupta, Age: 54, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 964, Name: Lakshmi Singh, Age: 19, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 965, Name: Ravi Naidu, Age: 55, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 966, Name: Rahul Patel, Age: 72, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 967, Name: Lakshmi Gupta, Age: 21, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 968, Name: Lakshmi Iyer, Age: 89, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 969, Name: Anita Singh, Age: 50, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 970, Name: Vijay Kumar, Age: 66, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 971, Name: Sita Iyer, Age: 34, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 972, Name: Kiran Das, Age: 77, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 973, Name: Sita Naidu, Age: 31, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 974, Name: Rahul Sharma, Age: 42, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 975, Name: Sita Reddy, Age: 28, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 976, Name: Kiran Naidu, Age: 53, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 977, Name: Ravi Gupta, Age: 81, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 978, Name: Sita Iyer, Age: 76, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 979, Name: Ravi Das, Age: 43, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 980, Name: Neha Gupta, Age: 35, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 981, Name: Neha Das, Age: 75, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 982, Name: Ravi Singh, Age: 66, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 983, Name: Priya Gupta, Age: 14, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 984, Name: Kiran Kumar, Age: 69, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 985, Name: Lakshmi Sharma, Age: 83, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 986, Name: Rahul Naidu, Age: 15, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 987, Name: Vijay Patel, Age: 41, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 988, Name: Sita Singh, Age: 36, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 989, Name: Ravi Singh, Age: 22, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 990, Name: Rahul Das, Age: 11, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 991, Name: Ravi Patel, Age: 85, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 992, Name: Neha Rao, Age: 77, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 993, Name: Ravi Singh, Age: 70, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 994, Name: Rahul Gupta, Age: 18, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 995, Name: Ravi Iyer, Age: 17, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 996, Name: Vijay Sharma, Age: 40, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 997, Name: Anita Iyer, Age: 72, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 998, Name: Rahul Gupta, Age: 7, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 999, Name: Kiran Reddy, Age: 81, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 1000, Name: Priya Reddy, Age: 64, Disease: COVID-19, Doctor: Dr. Meena
+
+====================================
+PATIENT MANAGEMENT
+==================
+1. Add Patient
+2. Display Patients
+3. Minimum Patient ID
+4. Maximum Patient ID
+5. Discharge Patient
+6. Sort Patients
+7. Back
+
+Choice: Minimum Patient ID: 1 - Lakshmi Das
+
+====================================
+PATIENT MANAGEMENT
+==================
+1. Add Patient
+2. Display Patients
+3. Minimum Patient ID
+4. Maximum Patient ID
+5. Discharge Patient
+6. Sort Patients
+7. Back
+
+Choice: Maximum Patient ID: 1000 - Priya Reddy
+
+====================================
+PATIENT MANAGEMENT
+==================
+1. Add Patient
+2. Display Patients
+3. Minimum Patient ID
+4. Maximum Patient ID
+5. Discharge Patient
+6. Sort Patients
+7. Back
+
+Choice: 
+Sort By:
+1. Alphabet
+2. Patient ID
+3. Age
+Choice: Patients sorted by Alphabet.
+
+====================================
+PATIENT MANAGEMENT
+==================
+1. Add Patient
+2. Display Patients
+3. Minimum Patient ID
+4. Maximum Patient ID
+5. Discharge Patient
+6. Sort Patients
+7. Back
+
+Choice: 
+Sort By:
+1. Alphabet
+2. Patient ID
+3. Age
+Choice: Patients sorted by Patient ID.
+
+====================================
+PATIENT MANAGEMENT
+==================
+1. Add Patient
+2. Display Patients
+3. Minimum Patient ID
+4. Maximum Patient ID
+5. Discharge Patient
+6. Sort Patients
+7. Back
+
+Choice: 
+Sort By:
+1. Alphabet
+2. Patient ID
+3. Age
+Choice: Patients sorted by Age.
+
+====================================
+PATIENT MANAGEMENT
+==================
+1. Add Patient
+2. Display Patients
+3. Minimum Patient ID
+4. Maximum Patient ID
+5. Discharge Patient
+6. Sort Patients
+7. Back
+
+Choice: 
+HEALTHNET
+INTELLIGENT HOSPITAL MANAGEMENT
+===============================
+1. Patient Management
+2. Data Retrieval & Analytics
+3. Contagious Disease Tracking
+4. Logistics & Routing
+5. Patient Sorting & Demographics
+6. Resource Optimization (Greedy & DP)
+7. Exit
+
+Choice: 
+====================================
+DATA RETRIEVAL & ANALYTICS
+==========================
+1. Retrieve EHR by Patient ID (BST Search)
+2. Display Sample of Patients (BST Inorder)
+3. Admission Date Analytics (Fenwick & Segment Tree)
+4. Back
+
+Choice: Enter Patient ID to search: Found: Patient ID: 101, Name: Lakshmi Rao, Age: 82, Disease: Kidney Disease, Doctor: Dr. Kavitha
+
+====================================
+DATA RETRIEVAL & ANALYTICS
+==========================
+1. Retrieve EHR by Patient ID (BST Search)
+2. Display Sample of Patients (BST Inorder)
+3. Admission Date Analytics (Fenwick & Segment Tree)
+4. Back
+
+Choice: --- Patients by Ascending ID ---
+Patient ID: 1, Name: Lakshmi Das, Age: 10, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 2, Name: Neha Singh, Age: 54, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 3, Name: Sita Singh, Age: 77, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 4, Name: Priya Kumar, Age: 5, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 5, Name: Kiran Kumar, Age: 74, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 6, Name: Sita Patel, Age: 16, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 7, Name: Neha Reddy, Age: 33, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 8, Name: Kiran Singh, Age: 86, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 9, Name: Vijay Gupta, Age: 29, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 10, Name: Lakshmi Naidu, Age: 6, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 11, Name: Anita Sharma, Age: 4, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 12, Name: Anita Iyer, Age: 90, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 13, Name: Amit Das, Age: 64, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 14, Name: Rahul Naidu, Age: 30, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 15, Name: Neha Gupta, Age: 18, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 16, Name: Priya Reddy, Age: 27, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 17, Name: Priya Gupta, Age: 70, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 18, Name: Ravi Reddy, Age: 28, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 19, Name: Sita Singh, Age: 43, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 20, Name: Neha Das, Age: 39, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 21, Name: Vijay Reddy, Age: 71, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 22, Name: Priya Reddy, Age: 63, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 23, Name: Lakshmi Kumar, Age: 87, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 24, Name: Kiran Sharma, Age: 38, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 25, Name: Rahul Singh, Age: 79, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 26, Name: Lakshmi Rao, Age: 8, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 27, Name: Sita Rao, Age: 38, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 28, Name: Sita Singh, Age: 59, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 29, Name: Rahul Kumar, Age: 27, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 30, Name: Anita Singh, Age: 83, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 31, Name: Amit Kumar, Age: 51, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 32, Name: Rahul Das, Age: 2, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 33, Name: Anita Gupta, Age: 28, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 34, Name: Amit Singh, Age: 42, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 35, Name: Vijay Das, Age: 48, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 36, Name: Amit Das, Age: 87, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 37, Name: Anita Sharma, Age: 1, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 38, Name: Anita Gupta, Age: 74, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 39, Name: Sita Rao, Age: 37, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 40, Name: Priya Patel, Age: 88, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 41, Name: Amit Patel, Age: 6, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 42, Name: Anita Sharma, Age: 43, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 43, Name: Sita Das, Age: 12, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 44, Name: Vijay Sharma, Age: 21, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 45, Name: Neha Reddy, Age: 74, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 46, Name: Lakshmi Das, Age: 12, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 47, Name: Priya Gupta, Age: 73, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 48, Name: Amit Reddy, Age: 49, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 49, Name: Lakshmi Gupta, Age: 85, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 50, Name: Rahul Das, Age: 56, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 51, Name: Vijay Sharma, Age: 23, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 52, Name: Ravi Gupta, Age: 79, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 53, Name: Priya Patel, Age: 21, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 54, Name: Vijay Gupta, Age: 27, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 55, Name: Priya Gupta, Age: 84, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 56, Name: Kiran Reddy, Age: 51, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 57, Name: Sita Reddy, Age: 82, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 58, Name: Kiran Gupta, Age: 7, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 59, Name: Kiran Kumar, Age: 32, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 60, Name: Rahul Sharma, Age: 64, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 61, Name: Neha Das, Age: 89, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 62, Name: Priya Das, Age: 30, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 63, Name: Neha Singh, Age: 31, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 64, Name: Sita Sharma, Age: 5, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 65, Name: Priya Rao, Age: 57, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 66, Name: Anita Rao, Age: 66, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 67, Name: Kiran Sharma, Age: 72, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 68, Name: Lakshmi Rao, Age: 41, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 69, Name: Anita Iyer, Age: 76, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 70, Name: Kiran Iyer, Age: 8, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 71, Name: Priya Naidu, Age: 59, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 72, Name: Anita Patel, Age: 73, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 73, Name: Vijay Kumar, Age: 52, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 74, Name: Ravi Iyer, Age: 68, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 75, Name: Sita Kumar, Age: 3, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 76, Name: Neha Singh, Age: 9, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 77, Name: Lakshmi Singh, Age: 37, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 78, Name: Vijay Sharma, Age: 37, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 79, Name: Ravi Gupta, Age: 35, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 80, Name: Vijay Naidu, Age: 43, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 81, Name: Rahul Rao, Age: 65, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 82, Name: Ravi Iyer, Age: 90, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 83, Name: Sita Reddy, Age: 72, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 84, Name: Anita Gupta, Age: 39, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 85, Name: Ravi Rao, Age: 87, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 86, Name: Vijay Gupta, Age: 57, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 87, Name: Priya Singh, Age: 3, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 88, Name: Priya Rao, Age: 53, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 89, Name: Amit Kumar, Age: 85, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 90, Name: Ravi Naidu, Age: 13, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 91, Name: Amit Patel, Age: 51, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 92, Name: Rahul Gupta, Age: 13, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 93, Name: Priya Naidu, Age: 27, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 94, Name: Ravi Gupta, Age: 25, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 95, Name: Amit Iyer, Age: 15, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 96, Name: Amit Das, Age: 23, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 97, Name: Kiran Sharma, Age: 10, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 98, Name: Neha Patel, Age: 85, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 99, Name: Priya Singh, Age: 24, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 100, Name: Anita Iyer, Age: 52, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 101, Name: Lakshmi Rao, Age: 82, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 102, Name: Ravi Singh, Age: 51, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 103, Name: Neha Das, Age: 5, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 104, Name: Priya Singh, Age: 89, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 105, Name: Kiran Reddy, Age: 50, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 106, Name: Rahul Gupta, Age: 25, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 107, Name: Vijay Das, Age: 33, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 108, Name: Neha Das, Age: 36, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 109, Name: Anita Reddy, Age: 68, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 110, Name: Priya Reddy, Age: 49, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 111, Name: Ravi Rao, Age: 35, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 112, Name: Sita Patel, Age: 3, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 113, Name: Anita Rao, Age: 7, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 114, Name: Ravi Patel, Age: 66, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 115, Name: Amit Naidu, Age: 5, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 116, Name: Ravi Reddy, Age: 24, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 117, Name: Priya Gupta, Age: 24, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 118, Name: Sita Iyer, Age: 66, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 119, Name: Vijay Singh, Age: 77, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 120, Name: Priya Patel, Age: 30, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 121, Name: Neha Das, Age: 34, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 122, Name: Priya Iyer, Age: 66, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 123, Name: Priya Rao, Age: 1, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 124, Name: Lakshmi Das, Age: 55, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 125, Name: Kiran Singh, Age: 40, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 126, Name: Anita Sharma, Age: 54, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 127, Name: Neha Reddy, Age: 13, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 128, Name: Amit Kumar, Age: 58, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 129, Name: Sita Gupta, Age: 18, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 130, Name: Rahul Naidu, Age: 8, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 131, Name: Anita Kumar, Age: 82, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 132, Name: Anita Das, Age: 84, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 133, Name: Anita Patel, Age: 15, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 134, Name: Ravi Sharma, Age: 70, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 135, Name: Ravi Gupta, Age: 41, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 136, Name: Amit Reddy, Age: 64, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 137, Name: Neha Patel, Age: 86, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 138, Name: Rahul Sharma, Age: 56, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 139, Name: Rahul Singh, Age: 55, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 140, Name: Rahul Patel, Age: 86, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 141, Name: Priya Iyer, Age: 39, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 142, Name: Anita Reddy, Age: 33, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 143, Name: Kiran Sharma, Age: 57, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 144, Name: Neha Iyer, Age: 89, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 145, Name: Ravi Reddy, Age: 47, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 146, Name: Anita Iyer, Age: 89, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 147, Name: Vijay Das, Age: 40, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 148, Name: Anita Rao, Age: 65, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 149, Name: Rahul Rao, Age: 53, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 150, Name: Lakshmi Patel, Age: 73, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 151, Name: Sita Reddy, Age: 60, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 152, Name: Lakshmi Gupta, Age: 52, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 153, Name: Lakshmi Iyer, Age: 65, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 154, Name: Ravi Reddy, Age: 24, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 155, Name: Sita Singh, Age: 50, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 156, Name: Ravi Singh, Age: 64, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 157, Name: Rahul Naidu, Age: 7, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 158, Name: Rahul Kumar, Age: 64, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 159, Name: Amit Das, Age: 83, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 160, Name: Kiran Rao, Age: 55, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 161, Name: Anita Singh, Age: 69, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 162, Name: Sita Reddy, Age: 3, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 163, Name: Anita Rao, Age: 63, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 164, Name: Sita Singh, Age: 75, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 165, Name: Anita Patel, Age: 9, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 166, Name: Amit Das, Age: 50, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 167, Name: Anita Iyer, Age: 11, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 168, Name: Priya Kumar, Age: 84, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 169, Name: Rahul Gupta, Age: 57, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 170, Name: Rahul Singh, Age: 61, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 171, Name: Sita Das, Age: 46, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 172, Name: Lakshmi Kumar, Age: 80, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 173, Name: Kiran Patel, Age: 61, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 174, Name: Priya Gupta, Age: 9, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 175, Name: Vijay Sharma, Age: 71, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 176, Name: Neha Reddy, Age: 35, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 177, Name: Vijay Patel, Age: 73, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 178, Name: Lakshmi Naidu, Age: 36, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 179, Name: Lakshmi Singh, Age: 73, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 180, Name: Sita Rao, Age: 68, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 181, Name: Lakshmi Kumar, Age: 58, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 182, Name: Vijay Gupta, Age: 62, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 183, Name: Lakshmi Reddy, Age: 57, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 184, Name: Anita Das, Age: 4, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 185, Name: Kiran Patel, Age: 28, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 186, Name: Kiran Naidu, Age: 12, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 187, Name: Rahul Das, Age: 52, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 188, Name: Rahul Naidu, Age: 35, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 189, Name: Kiran Gupta, Age: 88, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 190, Name: Kiran Das, Age: 51, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 191, Name: Priya Iyer, Age: 89, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 192, Name: Lakshmi Patel, Age: 79, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 193, Name: Kiran Das, Age: 63, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 194, Name: Lakshmi Rao, Age: 78, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 195, Name: Sita Rao, Age: 25, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 196, Name: Amit Rao, Age: 79, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 197, Name: Vijay Iyer, Age: 26, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 198, Name: Vijay Kumar, Age: 84, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 199, Name: Amit Iyer, Age: 41, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 200, Name: Sita Gupta, Age: 53, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 201, Name: Vijay Sharma, Age: 67, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 202, Name: Amit Singh, Age: 52, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 203, Name: Lakshmi Rao, Age: 29, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 204, Name: Rahul Gupta, Age: 72, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 205, Name: Vijay Sharma, Age: 1, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 206, Name: Amit Rao, Age: 64, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 207, Name: Ravi Rao, Age: 57, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 208, Name: Rahul Singh, Age: 38, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 209, Name: Priya Iyer, Age: 48, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 210, Name: Ravi Gupta, Age: 15, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 211, Name: Ravi Naidu, Age: 49, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 212, Name: Rahul Gupta, Age: 45, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 213, Name: Rahul Patel, Age: 72, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 214, Name: Ravi Das, Age: 71, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 215, Name: Lakshmi Gupta, Age: 39, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 216, Name: Sita Gupta, Age: 2, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 217, Name: Rahul Kumar, Age: 17, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 218, Name: Sita Sharma, Age: 51, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 219, Name: Rahul Gupta, Age: 86, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 220, Name: Amit Singh, Age: 28, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 221, Name: Vijay Das, Age: 2, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 222, Name: Amit Iyer, Age: 16, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 223, Name: Priya Patel, Age: 20, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 224, Name: Neha Kumar, Age: 52, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 225, Name: Priya Rao, Age: 44, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 226, Name: Vijay Gupta, Age: 2, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 227, Name: Neha Sharma, Age: 41, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 228, Name: Sita Singh, Age: 16, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 229, Name: Ravi Patel, Age: 4, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 230, Name: Ravi Singh, Age: 79, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 231, Name: Priya Patel, Age: 6, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 232, Name: Amit Patel, Age: 22, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 233, Name: Neha Das, Age: 55, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 234, Name: Sita Reddy, Age: 40, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 235, Name: Kiran Singh, Age: 26, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 236, Name: Lakshmi Singh, Age: 27, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 237, Name: Vijay Naidu, Age: 70, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 238, Name: Rahul Patel, Age: 59, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 239, Name: Rahul Rao, Age: 6, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 240, Name: Priya Sharma, Age: 69, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 241, Name: Neha Kumar, Age: 41, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 242, Name: Kiran Singh, Age: 85, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 243, Name: Vijay Sharma, Age: 30, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 244, Name: Ravi Singh, Age: 16, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 245, Name: Priya Reddy, Age: 26, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 246, Name: Rahul Naidu, Age: 1, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 247, Name: Rahul Reddy, Age: 50, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 248, Name: Kiran Das, Age: 79, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 249, Name: Lakshmi Iyer, Age: 23, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 250, Name: Priya Kumar, Age: 6, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 251, Name: Sita Kumar, Age: 50, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 252, Name: Priya Reddy, Age: 54, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 253, Name: Lakshmi Kumar, Age: 7, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 254, Name: Anita Naidu, Age: 57, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 255, Name: Vijay Reddy, Age: 50, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 256, Name: Lakshmi Das, Age: 83, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 257, Name: Sita Iyer, Age: 47, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 258, Name: Neha Patel, Age: 22, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 259, Name: Vijay Rao, Age: 81, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 260, Name: Rahul Rao, Age: 66, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 261, Name: Lakshmi Das, Age: 41, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 262, Name: Ravi Kumar, Age: 26, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 263, Name: Ravi Kumar, Age: 75, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 264, Name: Lakshmi Gupta, Age: 31, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 265, Name: Priya Reddy, Age: 23, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 266, Name: Amit Reddy, Age: 48, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 267, Name: Kiran Naidu, Age: 61, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 268, Name: Neha Patel, Age: 79, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 269, Name: Priya Das, Age: 26, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 270, Name: Kiran Kumar, Age: 39, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 271, Name: Rahul Das, Age: 11, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 272, Name: Anita Gupta, Age: 6, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 273, Name: Lakshmi Gupta, Age: 90, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 274, Name: Lakshmi Singh, Age: 52, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 275, Name: Vijay Kumar, Age: 57, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 276, Name: Amit Kumar, Age: 60, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 277, Name: Sita Singh, Age: 5, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 278, Name: Kiran Sharma, Age: 6, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 279, Name: Ravi Singh, Age: 18, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 280, Name: Kiran Naidu, Age: 6, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 281, Name: Amit Das, Age: 4, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 282, Name: Priya Gupta, Age: 25, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 283, Name: Sita Iyer, Age: 20, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 284, Name: Rahul Singh, Age: 41, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 285, Name: Priya Iyer, Age: 42, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 286, Name: Kiran Patel, Age: 35, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 287, Name: Anita Iyer, Age: 18, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 288, Name: Vijay Rao, Age: 74, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 289, Name: Vijay Sharma, Age: 37, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 290, Name: Rahul Naidu, Age: 57, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 291, Name: Priya Kumar, Age: 9, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 292, Name: Neha Gupta, Age: 79, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 293, Name: Vijay Gupta, Age: 12, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 294, Name: Priya Patel, Age: 64, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 295, Name: Sita Singh, Age: 86, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 296, Name: Lakshmi Gupta, Age: 72, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 297, Name: Amit Singh, Age: 6, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 298, Name: Amit Sharma, Age: 41, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 299, Name: Anita Reddy, Age: 27, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 300, Name: Vijay Sharma, Age: 59, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 301, Name: Priya Iyer, Age: 8, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 302, Name: Vijay Reddy, Age: 77, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 303, Name: Ravi Kumar, Age: 1, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 304, Name: Rahul Patel, Age: 47, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 305, Name: Sita Reddy, Age: 32, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 306, Name: Vijay Iyer, Age: 86, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 307, Name: Anita Rao, Age: 45, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 308, Name: Lakshmi Sharma, Age: 49, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 309, Name: Vijay Rao, Age: 64, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 310, Name: Anita Reddy, Age: 64, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 311, Name: Vijay Singh, Age: 24, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 312, Name: Kiran Kumar, Age: 38, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 313, Name: Lakshmi Gupta, Age: 6, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 314, Name: Lakshmi Sharma, Age: 6, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 315, Name: Priya Das, Age: 20, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 316, Name: Lakshmi Patel, Age: 40, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 317, Name: Kiran Iyer, Age: 83, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 318, Name: Kiran Naidu, Age: 19, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 319, Name: Vijay Naidu, Age: 3, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 320, Name: Ravi Sharma, Age: 22, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 321, Name: Sita Gupta, Age: 4, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 322, Name: Priya Kumar, Age: 14, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 323, Name: Priya Das, Age: 88, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 324, Name: Neha Das, Age: 11, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 325, Name: Vijay Reddy, Age: 75, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 326, Name: Rahul Kumar, Age: 18, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 327, Name: Sita Gupta, Age: 68, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 328, Name: Amit Iyer, Age: 42, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 329, Name: Kiran Rao, Age: 82, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 330, Name: Neha Iyer, Age: 36, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 331, Name: Vijay Kumar, Age: 46, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 332, Name: Lakshmi Patel, Age: 3, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 333, Name: Kiran Das, Age: 87, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 334, Name: Amit Singh, Age: 89, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 335, Name: Ravi Sharma, Age: 82, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 336, Name: Neha Iyer, Age: 50, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 337, Name: Rahul Naidu, Age: 82, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 338, Name: Amit Iyer, Age: 6, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 339, Name: Vijay Sharma, Age: 66, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 340, Name: Priya Gupta, Age: 41, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 341, Name: Sita Gupta, Age: 85, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 342, Name: Rahul Iyer, Age: 37, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 343, Name: Neha Sharma, Age: 77, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 344, Name: Rahul Sharma, Age: 63, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 345, Name: Kiran Rao, Age: 34, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 346, Name: Lakshmi Singh, Age: 64, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 347, Name: Vijay Reddy, Age: 56, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 348, Name: Lakshmi Patel, Age: 35, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 349, Name: Neha Gupta, Age: 66, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 350, Name: Sita Kumar, Age: 55, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 351, Name: Amit Sharma, Age: 83, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 352, Name: Neha Das, Age: 30, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 353, Name: Kiran Sharma, Age: 58, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 354, Name: Vijay Das, Age: 60, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 355, Name: Priya Gupta, Age: 28, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 356, Name: Rahul Kumar, Age: 9, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 357, Name: Kiran Gupta, Age: 64, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 358, Name: Neha Rao, Age: 63, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 359, Name: Ravi Kumar, Age: 87, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 360, Name: Kiran Singh, Age: 81, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 361, Name: Neha Sharma, Age: 34, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 362, Name: Rahul Singh, Age: 22, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 363, Name: Kiran Gupta, Age: 2, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 364, Name: Anita Kumar, Age: 52, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 365, Name: Rahul Das, Age: 25, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 366, Name: Ravi Das, Age: 35, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 367, Name: Sita Patel, Age: 14, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 368, Name: Vijay Kumar, Age: 61, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 369, Name: Anita Kumar, Age: 60, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 370, Name: Anita Naidu, Age: 29, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 371, Name: Neha Patel, Age: 76, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 372, Name: Neha Rao, Age: 48, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 373, Name: Sita Kumar, Age: 44, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 374, Name: Priya Iyer, Age: 12, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 375, Name: Rahul Naidu, Age: 18, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 376, Name: Sita Singh, Age: 80, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 377, Name: Kiran Sharma, Age: 29, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 378, Name: Vijay Iyer, Age: 31, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 379, Name: Rahul Rao, Age: 12, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 380, Name: Amit Gupta, Age: 1, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 381, Name: Rahul Patel, Age: 22, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 382, Name: Kiran Gupta, Age: 90, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 383, Name: Anita Kumar, Age: 28, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 384, Name: Rahul Iyer, Age: 62, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 385, Name: Anita Singh, Age: 27, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 386, Name: Sita Iyer, Age: 24, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 387, Name: Priya Sharma, Age: 73, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 388, Name: Neha Das, Age: 38, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 389, Name: Vijay Das, Age: 56, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 390, Name: Lakshmi Reddy, Age: 79, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 391, Name: Kiran Naidu, Age: 19, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 392, Name: Lakshmi Singh, Age: 35, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 393, Name: Lakshmi Kumar, Age: 4, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 394, Name: Lakshmi Reddy, Age: 61, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 395, Name: Kiran Singh, Age: 6, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 396, Name: Lakshmi Gupta, Age: 64, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 397, Name: Rahul Iyer, Age: 44, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 398, Name: Kiran Das, Age: 3, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 399, Name: Vijay Naidu, Age: 58, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 400, Name: Vijay Gupta, Age: 25, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 401, Name: Kiran Sharma, Age: 6, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 402, Name: Ravi Gupta, Age: 35, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 403, Name: Anita Das, Age: 30, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 404, Name: Neha Singh, Age: 22, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 405, Name: Lakshmi Rao, Age: 4, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 406, Name: Lakshmi Sharma, Age: 24, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 407, Name: Anita Kumar, Age: 78, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 408, Name: Lakshmi Sharma, Age: 73, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 409, Name: Rahul Singh, Age: 75, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 410, Name: Kiran Iyer, Age: 20, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 411, Name: Vijay Iyer, Age: 75, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 412, Name: Anita Patel, Age: 81, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 413, Name: Ravi Iyer, Age: 11, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 414, Name: Ravi Das, Age: 87, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 415, Name: Ravi Patel, Age: 46, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 416, Name: Ravi Das, Age: 69, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 417, Name: Kiran Rao, Age: 83, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 418, Name: Kiran Sharma, Age: 18, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 419, Name: Priya Patel, Age: 19, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 420, Name: Ravi Rao, Age: 74, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 421, Name: Kiran Iyer, Age: 54, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 422, Name: Rahul Gupta, Age: 69, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 423, Name: Vijay Gupta, Age: 61, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 424, Name: Vijay Naidu, Age: 88, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 425, Name: Anita Das, Age: 10, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 426, Name: Vijay Reddy, Age: 10, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 427, Name: Amit Sharma, Age: 14, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 428, Name: Priya Gupta, Age: 5, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 429, Name: Rahul Das, Age: 10, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 430, Name: Kiran Reddy, Age: 58, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 431, Name: Rahul Kumar, Age: 83, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 432, Name: Sita Das, Age: 88, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 433, Name: Sita Iyer, Age: 27, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 434, Name: Ravi Iyer, Age: 77, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 435, Name: Kiran Gupta, Age: 90, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 436, Name: Ravi Sharma, Age: 47, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 437, Name: Anita Sharma, Age: 49, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 438, Name: Ravi Naidu, Age: 80, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 439, Name: Anita Patel, Age: 29, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 440, Name: Kiran Rao, Age: 12, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 441, Name: Amit Rao, Age: 52, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 442, Name: Neha Naidu, Age: 29, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 443, Name: Vijay Rao, Age: 73, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 444, Name: Ravi Reddy, Age: 28, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 445, Name: Neha Reddy, Age: 85, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 446, Name: Kiran Kumar, Age: 31, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 447, Name: Anita Patel, Age: 81, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 448, Name: Priya Sharma, Age: 4, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 449, Name: Kiran Singh, Age: 90, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 450, Name: Lakshmi Singh, Age: 69, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 451, Name: Ravi Singh, Age: 86, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 452, Name: Lakshmi Rao, Age: 52, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 453, Name: Ravi Sharma, Age: 90, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 454, Name: Ravi Rao, Age: 88, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 455, Name: Sita Reddy, Age: 30, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 456, Name: Priya Rao, Age: 55, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 457, Name: Rahul Singh, Age: 29, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 458, Name: Priya Iyer, Age: 7, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 459, Name: Lakshmi Singh, Age: 78, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 460, Name: Ravi Singh, Age: 54, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 461, Name: Neha Das, Age: 84, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 462, Name: Lakshmi Iyer, Age: 85, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 463, Name: Kiran Singh, Age: 13, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 464, Name: Priya Das, Age: 13, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 465, Name: Lakshmi Patel, Age: 41, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 466, Name: Amit Das, Age: 25, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 467, Name: Rahul Sharma, Age: 24, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 468, Name: Rahul Sharma, Age: 85, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 469, Name: Priya Gupta, Age: 84, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 470, Name: Sita Iyer, Age: 30, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 471, Name: Anita Reddy, Age: 55, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 472, Name: Amit Sharma, Age: 42, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 473, Name: Vijay Reddy, Age: 70, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 474, Name: Vijay Reddy, Age: 67, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 475, Name: Anita Naidu, Age: 10, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 476, Name: Amit Gupta, Age: 84, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 477, Name: Ravi Iyer, Age: 38, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 478, Name: Priya Kumar, Age: 27, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 479, Name: Rahul Patel, Age: 21, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 480, Name: Anita Iyer, Age: 68, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 481, Name: Kiran Singh, Age: 38, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 482, Name: Anita Patel, Age: 4, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 483, Name: Neha Iyer, Age: 25, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 484, Name: Rahul Singh, Age: 30, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 485, Name: Lakshmi Das, Age: 61, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 486, Name: Vijay Gupta, Age: 40, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 487, Name: Kiran Kumar, Age: 9, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 488, Name: Sita Kumar, Age: 69, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 489, Name: Amit Reddy, Age: 67, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 490, Name: Neha Sharma, Age: 62, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 491, Name: Sita Patel, Age: 78, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 492, Name: Anita Reddy, Age: 80, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 493, Name: Amit Das, Age: 49, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 494, Name: Amit Patel, Age: 79, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 495, Name: Ravi Patel, Age: 41, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 496, Name: Lakshmi Iyer, Age: 32, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 497, Name: Priya Singh, Age: 46, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 498, Name: Priya Kumar, Age: 14, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 499, Name: Priya Gupta, Age: 64, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 500, Name: Anita Iyer, Age: 6, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 501, Name: Lakshmi Sharma, Age: 11, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 502, Name: Rahul Rao, Age: 75, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 503, Name: Rahul Iyer, Age: 19, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 504, Name: Vijay Rao, Age: 20, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 505, Name: Vijay Sharma, Age: 9, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 506, Name: Ravi Rao, Age: 5, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 507, Name: Ravi Singh, Age: 54, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 508, Name: Sita Naidu, Age: 34, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 509, Name: Sita Iyer, Age: 16, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 510, Name: Ravi Gupta, Age: 25, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 511, Name: Ravi Das, Age: 82, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 512, Name: Neha Iyer, Age: 64, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 513, Name: Priya Kumar, Age: 60, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 514, Name: Neha Iyer, Age: 45, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 515, Name: Rahul Das, Age: 89, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 516, Name: Vijay Reddy, Age: 30, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 517, Name: Ravi Naidu, Age: 49, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 518, Name: Neha Gupta, Age: 37, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 519, Name: Neha Naidu, Age: 74, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 520, Name: Amit Singh, Age: 31, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 521, Name: Lakshmi Rao, Age: 46, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 522, Name: Priya Gupta, Age: 83, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 523, Name: Ravi Das, Age: 56, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 524, Name: Anita Naidu, Age: 67, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 525, Name: Lakshmi Gupta, Age: 38, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 526, Name: Anita Kumar, Age: 61, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 527, Name: Anita Singh, Age: 58, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 528, Name: Priya Naidu, Age: 43, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 529, Name: Rahul Reddy, Age: 24, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 530, Name: Kiran Patel, Age: 85, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 531, Name: Ravi Das, Age: 1, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 532, Name: Vijay Gupta, Age: 6, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 533, Name: Amit Reddy, Age: 10, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 534, Name: Ravi Naidu, Age: 4, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 535, Name: Vijay Iyer, Age: 44, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 536, Name: Amit Sharma, Age: 10, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 537, Name: Priya Rao, Age: 78, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 538, Name: Sita Singh, Age: 39, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 539, Name: Lakshmi Patel, Age: 47, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 540, Name: Priya Reddy, Age: 13, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 541, Name: Lakshmi Rao, Age: 4, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 542, Name: Sita Patel, Age: 7, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 543, Name: Amit Singh, Age: 28, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 544, Name: Anita Iyer, Age: 53, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 545, Name: Kiran Naidu, Age: 5, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 546, Name: Rahul Iyer, Age: 39, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 547, Name: Sita Rao, Age: 54, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 548, Name: Rahul Sharma, Age: 88, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 549, Name: Lakshmi Rao, Age: 40, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 550, Name: Kiran Naidu, Age: 51, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 551, Name: Ravi Patel, Age: 70, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 552, Name: Kiran Reddy, Age: 57, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 553, Name: Rahul Das, Age: 17, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 554, Name: Sita Kumar, Age: 83, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 555, Name: Sita Patel, Age: 58, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 556, Name: Vijay Sharma, Age: 32, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 557, Name: Anita Patel, Age: 24, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 558, Name: Neha Sharma, Age: 36, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 559, Name: Amit Iyer, Age: 8, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 560, Name: Anita Rao, Age: 4, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 561, Name: Kiran Gupta, Age: 88, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 562, Name: Rahul Naidu, Age: 31, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 563, Name: Ravi Singh, Age: 42, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 564, Name: Kiran Reddy, Age: 42, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 565, Name: Neha Sharma, Age: 28, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 566, Name: Priya Patel, Age: 77, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 567, Name: Neha Patel, Age: 31, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 568, Name: Rahul Rao, Age: 57, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 569, Name: Neha Singh, Age: 26, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 570, Name: Ravi Patel, Age: 38, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 571, Name: Lakshmi Singh, Age: 5, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 572, Name: Sita Reddy, Age: 31, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 573, Name: Anita Gupta, Age: 81, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 574, Name: Vijay Reddy, Age: 2, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 575, Name: Anita Gupta, Age: 63, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 576, Name: Kiran Patel, Age: 70, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 577, Name: Lakshmi Patel, Age: 75, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 578, Name: Neha Iyer, Age: 67, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 579, Name: Amit Das, Age: 78, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 580, Name: Sita Naidu, Age: 5, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 581, Name: Rahul Singh, Age: 10, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 582, Name: Ravi Singh, Age: 33, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 583, Name: Sita Naidu, Age: 57, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 584, Name: Amit Reddy, Age: 68, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 585, Name: Priya Das, Age: 44, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 586, Name: Amit Kumar, Age: 11, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 587, Name: Kiran Singh, Age: 36, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 588, Name: Amit Singh, Age: 19, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 589, Name: Ravi Sharma, Age: 81, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 590, Name: Amit Reddy, Age: 28, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 591, Name: Lakshmi Rao, Age: 81, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 592, Name: Kiran Patel, Age: 77, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 593, Name: Amit Naidu, Age: 37, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 594, Name: Ravi Patel, Age: 67, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 595, Name: Lakshmi Reddy, Age: 5, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 596, Name: Anita Kumar, Age: 57, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 597, Name: Rahul Naidu, Age: 72, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 598, Name: Amit Das, Age: 14, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 599, Name: Vijay Kumar, Age: 24, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 600, Name: Ravi Patel, Age: 75, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 601, Name: Amit Sharma, Age: 7, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 602, Name: Sita Iyer, Age: 90, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 603, Name: Amit Rao, Age: 42, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 604, Name: Kiran Reddy, Age: 78, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 605, Name: Neha Das, Age: 40, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 606, Name: Priya Kumar, Age: 58, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 607, Name: Priya Sharma, Age: 66, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 608, Name: Lakshmi Das, Age: 83, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 609, Name: Sita Patel, Age: 60, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 610, Name: Sita Das, Age: 61, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 611, Name: Kiran Gupta, Age: 80, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 612, Name: Lakshmi Kumar, Age: 16, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 613, Name: Sita Gupta, Age: 25, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 614, Name: Vijay Reddy, Age: 2, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 615, Name: Anita Rao, Age: 49, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 616, Name: Anita Singh, Age: 11, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 617, Name: Sita Kumar, Age: 81, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 618, Name: Sita Naidu, Age: 90, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 619, Name: Amit Iyer, Age: 58, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 620, Name: Vijay Rao, Age: 21, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 621, Name: Anita Singh, Age: 27, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 622, Name: Sita Singh, Age: 36, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 623, Name: Vijay Rao, Age: 8, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 624, Name: Ravi Kumar, Age: 39, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 625, Name: Kiran Kumar, Age: 21, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 626, Name: Vijay Rao, Age: 86, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 627, Name: Rahul Reddy, Age: 27, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 628, Name: Kiran Iyer, Age: 76, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 629, Name: Lakshmi Iyer, Age: 85, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 630, Name: Priya Rao, Age: 21, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 631, Name: Ravi Das, Age: 48, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 632, Name: Sita Kumar, Age: 1, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 633, Name: Anita Gupta, Age: 81, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 634, Name: Rahul Reddy, Age: 66, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 635, Name: Ravi Naidu, Age: 74, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 636, Name: Amit Reddy, Age: 20, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 637, Name: Vijay Iyer, Age: 87, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 638, Name: Sita Gupta, Age: 51, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 639, Name: Ravi Reddy, Age: 2, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 640, Name: Sita Kumar, Age: 82, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 641, Name: Anita Das, Age: 29, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 642, Name: Priya Das, Age: 51, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 643, Name: Neha Iyer, Age: 17, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 644, Name: Sita Reddy, Age: 59, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 645, Name: Amit Naidu, Age: 85, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 646, Name: Lakshmi Kumar, Age: 90, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 647, Name: Amit Naidu, Age: 34, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 648, Name: Priya Patel, Age: 6, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 649, Name: Rahul Das, Age: 88, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 650, Name: Ravi Kumar, Age: 26, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 651, Name: Ravi Singh, Age: 47, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 652, Name: Lakshmi Rao, Age: 78, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 653, Name: Ravi Reddy, Age: 80, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 654, Name: Ravi Sharma, Age: 48, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 655, Name: Anita Gupta, Age: 31, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 656, Name: Anita Reddy, Age: 56, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 657, Name: Rahul Iyer, Age: 83, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 658, Name: Lakshmi Rao, Age: 17, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 659, Name: Ravi Rao, Age: 86, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 660, Name: Lakshmi Reddy, Age: 31, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 661, Name: Vijay Naidu, Age: 71, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 662, Name: Priya Naidu, Age: 18, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 663, Name: Neha Gupta, Age: 48, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 664, Name: Priya Rao, Age: 64, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 665, Name: Amit Rao, Age: 51, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 666, Name: Sita Gupta, Age: 65, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 667, Name: Vijay Naidu, Age: 88, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 668, Name: Lakshmi Rao, Age: 37, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 669, Name: Sita Rao, Age: 70, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 670, Name: Sita Iyer, Age: 75, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 671, Name: Rahul Gupta, Age: 61, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 672, Name: Amit Sharma, Age: 10, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 673, Name: Amit Patel, Age: 68, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 674, Name: Vijay Rao, Age: 64, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 675, Name: Vijay Iyer, Age: 37, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 676, Name: Lakshmi Patel, Age: 52, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 677, Name: Amit Singh, Age: 87, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 678, Name: Anita Kumar, Age: 27, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 679, Name: Amit Iyer, Age: 51, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 680, Name: Sita Patel, Age: 13, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 681, Name: Priya Das, Age: 24, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 682, Name: Neha Naidu, Age: 41, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 683, Name: Ravi Sharma, Age: 10, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 684, Name: Lakshmi Kumar, Age: 62, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 685, Name: Sita Sharma, Age: 19, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 686, Name: Sita Kumar, Age: 39, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 687, Name: Vijay Rao, Age: 83, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 688, Name: Rahul Iyer, Age: 6, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 689, Name: Rahul Gupta, Age: 25, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 690, Name: Kiran Singh, Age: 47, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 691, Name: Amit Singh, Age: 77, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 692, Name: Amit Reddy, Age: 35, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 693, Name: Priya Sharma, Age: 13, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 694, Name: Anita Kumar, Age: 20, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 695, Name: Anita Patel, Age: 40, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 696, Name: Lakshmi Singh, Age: 45, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 697, Name: Vijay Kumar, Age: 41, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 698, Name: Anita Gupta, Age: 72, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 699, Name: Priya Singh, Age: 79, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 700, Name: Neha Patel, Age: 74, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 701, Name: Sita Iyer, Age: 6, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 702, Name: Sita Rao, Age: 64, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 703, Name: Vijay Gupta, Age: 12, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 704, Name: Amit Rao, Age: 16, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 705, Name: Lakshmi Naidu, Age: 86, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 706, Name: Neha Reddy, Age: 67, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 707, Name: Amit Singh, Age: 12, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 708, Name: Kiran Naidu, Age: 6, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 709, Name: Amit Kumar, Age: 42, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 710, Name: Anita Das, Age: 50, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 711, Name: Rahul Naidu, Age: 29, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 712, Name: Amit Singh, Age: 29, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 713, Name: Kiran Rao, Age: 17, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 714, Name: Lakshmi Sharma, Age: 13, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 715, Name: Vijay Iyer, Age: 35, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 716, Name: Vijay Iyer, Age: 64, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 717, Name: Anita Sharma, Age: 69, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 718, Name: Priya Patel, Age: 26, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 719, Name: Lakshmi Rao, Age: 80, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 720, Name: Anita Iyer, Age: 38, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 721, Name: Vijay Patel, Age: 48, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 722, Name: Vijay Gupta, Age: 21, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 723, Name: Ravi Sharma, Age: 64, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 724, Name: Priya Das, Age: 55, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 725, Name: Sita Gupta, Age: 61, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 726, Name: Lakshmi Kumar, Age: 67, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 727, Name: Priya Kumar, Age: 74, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 728, Name: Priya Iyer, Age: 86, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 729, Name: Rahul Patel, Age: 5, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 730, Name: Amit Sharma, Age: 33, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 731, Name: Neha Patel, Age: 61, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 732, Name: Lakshmi Reddy, Age: 42, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 733, Name: Sita Patel, Age: 16, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 734, Name: Anita Rao, Age: 44, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 735, Name: Rahul Rao, Age: 5, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 736, Name: Priya Patel, Age: 16, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 737, Name: Kiran Iyer, Age: 22, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 738, Name: Ravi Iyer, Age: 61, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 739, Name: Priya Rao, Age: 10, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 740, Name: Vijay Iyer, Age: 90, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 741, Name: Priya Reddy, Age: 77, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 742, Name: Neha Gupta, Age: 23, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 743, Name: Anita Singh, Age: 12, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 744, Name: Lakshmi Naidu, Age: 58, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 745, Name: Anita Sharma, Age: 68, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 746, Name: Vijay Gupta, Age: 11, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 747, Name: Neha Patel, Age: 67, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 748, Name: Ravi Gupta, Age: 72, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 749, Name: Anita Kumar, Age: 81, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 750, Name: Ravi Rao, Age: 72, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 751, Name: Anita Iyer, Age: 44, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 752, Name: Sita Kumar, Age: 49, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 753, Name: Rahul Sharma, Age: 26, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 754, Name: Ravi Singh, Age: 48, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 755, Name: Kiran Sharma, Age: 31, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 756, Name: Sita Naidu, Age: 8, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 757, Name: Sita Sharma, Age: 77, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 758, Name: Lakshmi Sharma, Age: 40, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 759, Name: Neha Singh, Age: 55, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 760, Name: Priya Rao, Age: 13, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 761, Name: Neha Singh, Age: 5, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 762, Name: Vijay Das, Age: 57, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 763, Name: Rahul Singh, Age: 61, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 764, Name: Lakshmi Gupta, Age: 19, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 765, Name: Neha Iyer, Age: 62, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 766, Name: Priya Naidu, Age: 51, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 767, Name: Amit Gupta, Age: 42, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 768, Name: Kiran Singh, Age: 9, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 769, Name: Rahul Das, Age: 44, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 770, Name: Priya Rao, Age: 58, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 771, Name: Kiran Naidu, Age: 26, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 772, Name: Lakshmi Sharma, Age: 65, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 773, Name: Priya Singh, Age: 21, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 774, Name: Neha Reddy, Age: 24, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 775, Name: Kiran Sharma, Age: 3, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 776, Name: Lakshmi Das, Age: 89, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 777, Name: Ravi Iyer, Age: 21, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 778, Name: Sita Singh, Age: 5, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 779, Name: Sita Kumar, Age: 37, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 780, Name: Rahul Naidu, Age: 4, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 781, Name: Ravi Singh, Age: 50, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 782, Name: Neha Sharma, Age: 17, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 783, Name: Neha Patel, Age: 47, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 784, Name: Kiran Gupta, Age: 36, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 785, Name: Vijay Iyer, Age: 81, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 786, Name: Lakshmi Reddy, Age: 73, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 787, Name: Priya Iyer, Age: 61, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 788, Name: Rahul Naidu, Age: 86, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 789, Name: Sita Iyer, Age: 58, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 790, Name: Rahul Naidu, Age: 81, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 791, Name: Kiran Patel, Age: 11, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 792, Name: Kiran Iyer, Age: 16, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 793, Name: Ravi Reddy, Age: 33, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 794, Name: Kiran Patel, Age: 40, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 795, Name: Amit Reddy, Age: 17, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 796, Name: Rahul Patel, Age: 85, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 797, Name: Sita Gupta, Age: 50, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 798, Name: Kiran Naidu, Age: 66, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 799, Name: Priya Singh, Age: 36, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 800, Name: Sita Rao, Age: 46, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 801, Name: Sita Rao, Age: 74, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 802, Name: Ravi Reddy, Age: 26, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 803, Name: Vijay Kumar, Age: 43, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 804, Name: Priya Naidu, Age: 34, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 805, Name: Lakshmi Gupta, Age: 63, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 806, Name: Anita Rao, Age: 55, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 807, Name: Vijay Gupta, Age: 78, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 808, Name: Amit Kumar, Age: 53, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 809, Name: Amit Patel, Age: 53, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 810, Name: Neha Iyer, Age: 49, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 811, Name: Sita Iyer, Age: 27, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 812, Name: Ravi Sharma, Age: 90, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 813, Name: Vijay Iyer, Age: 1, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 814, Name: Vijay Das, Age: 17, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 815, Name: Neha Das, Age: 68, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 816, Name: Kiran Rao, Age: 21, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 817, Name: Rahul Naidu, Age: 82, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 818, Name: Priya Sharma, Age: 56, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 819, Name: Kiran Patel, Age: 71, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 820, Name: Rahul Sharma, Age: 31, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 821, Name: Priya Kumar, Age: 43, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 822, Name: Vijay Das, Age: 1, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 823, Name: Ravi Iyer, Age: 58, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 824, Name: Lakshmi Singh, Age: 90, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 825, Name: Sita Das, Age: 65, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 826, Name: Anita Gupta, Age: 43, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 827, Name: Sita Singh, Age: 8, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 828, Name: Amit Gupta, Age: 65, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 829, Name: Kiran Sharma, Age: 60, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 830, Name: Anita Gupta, Age: 63, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 831, Name: Vijay Das, Age: 42, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 832, Name: Amit Patel, Age: 5, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 833, Name: Ravi Gupta, Age: 33, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 834, Name: Lakshmi Sharma, Age: 46, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 835, Name: Priya Gupta, Age: 23, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 836, Name: Neha Rao, Age: 47, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 837, Name: Lakshmi Kumar, Age: 13, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 838, Name: Vijay Singh, Age: 73, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 839, Name: Sita Patel, Age: 8, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 840, Name: Sita Iyer, Age: 49, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 841, Name: Amit Sharma, Age: 52, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 842, Name: Priya Rao, Age: 54, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 843, Name: Kiran Rao, Age: 49, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 844, Name: Rahul Iyer, Age: 64, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 845, Name: Ravi Singh, Age: 10, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 846, Name: Rahul Patel, Age: 56, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 847, Name: Lakshmi Das, Age: 18, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 848, Name: Lakshmi Kumar, Age: 84, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 849, Name: Kiran Gupta, Age: 83, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 850, Name: Rahul Rao, Age: 11, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 851, Name: Lakshmi Iyer, Age: 69, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 852, Name: Amit Naidu, Age: 55, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 853, Name: Kiran Sharma, Age: 12, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 854, Name: Neha Kumar, Age: 42, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 855, Name: Amit Singh, Age: 17, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 856, Name: Lakshmi Kumar, Age: 52, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 857, Name: Anita Singh, Age: 69, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 858, Name: Priya Gupta, Age: 73, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 859, Name: Sita Patel, Age: 39, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 860, Name: Anita Das, Age: 82, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 861, Name: Sita Rao, Age: 11, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 862, Name: Anita Rao, Age: 78, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 863, Name: Neha Patel, Age: 51, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 864, Name: Priya Rao, Age: 37, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 865, Name: Sita Iyer, Age: 90, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 866, Name: Priya Patel, Age: 2, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 867, Name: Lakshmi Iyer, Age: 49, Disease: Diabetes, Doctor: Dr. Meena
+Patient ID: 868, Name: Rahul Naidu, Age: 17, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 869, Name: Anita Das, Age: 83, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 870, Name: Neha Naidu, Age: 77, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 871, Name: Amit Das, Age: 86, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 872, Name: Sita Das, Age: 39, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 873, Name: Anita Gupta, Age: 42, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 874, Name: Anita Reddy, Age: 9, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 875, Name: Ravi Sharma, Age: 58, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 876, Name: Kiran Kumar, Age: 59, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 877, Name: Priya Rao, Age: 77, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 878, Name: Rahul Gupta, Age: 53, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 879, Name: Lakshmi Reddy, Age: 3, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 880, Name: Vijay Gupta, Age: 40, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 881, Name: Vijay Rao, Age: 39, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 882, Name: Vijay Naidu, Age: 44, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 883, Name: Lakshmi Iyer, Age: 16, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 884, Name: Ravi Gupta, Age: 49, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 885, Name: Anita Gupta, Age: 12, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 886, Name: Rahul Das, Age: 61, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 887, Name: Rahul Reddy, Age: 60, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 888, Name: Kiran Gupta, Age: 17, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 889, Name: Vijay Sharma, Age: 7, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 890, Name: Amit Singh, Age: 66, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 891, Name: Neha Das, Age: 59, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 892, Name: Vijay Das, Age: 22, Disease: Heart Disease, Doctor: Dr. Suresh
+Patient ID: 893, Name: Vijay Rao, Age: 75, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 894, Name: Sita Singh, Age: 60, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 895, Name: Ravi Rao, Age: 25, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 896, Name: Vijay Kumar, Age: 69, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 897, Name: Sita Naidu, Age: 36, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 898, Name: Lakshmi Das, Age: 47, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 899, Name: Lakshmi Das, Age: 71, Disease: COVID-19, Doctor: Dr. Ramesh
+Patient ID: 900, Name: Neha Iyer, Age: 45, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 901, Name: Sita Iyer, Age: 76, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 902, Name: Sita Patel, Age: 25, Disease: Cancer, Doctor: Dr. Meena
+Patient ID: 903, Name: Sita Reddy, Age: 68, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 904, Name: Ravi Sharma, Age: 11, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 905, Name: Kiran Patel, Age: 58, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 906, Name: Sita Singh, Age: 62, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 907, Name: Kiran Kumar, Age: 19, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 908, Name: Sita Singh, Age: 30, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 909, Name: Rahul Naidu, Age: 85, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 910, Name: Amit Singh, Age: 74, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 911, Name: Rahul Das, Age: 25, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 912, Name: Neha Gupta, Age: 41, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 913, Name: Anita Gupta, Age: 35, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 914, Name: Neha Kumar, Age: 60, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 915, Name: Ravi Kumar, Age: 89, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 916, Name: Lakshmi Iyer, Age: 25, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 917, Name: Amit Patel, Age: 15, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 918, Name: Amit Gupta, Age: 84, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 919, Name: Anita Sharma, Age: 81, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 920, Name: Ravi Patel, Age: 7, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 921, Name: Priya Rao, Age: 76, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 922, Name: Priya Kumar, Age: 53, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 923, Name: Rahul Gupta, Age: 48, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 924, Name: Vijay Patel, Age: 19, Disease: Kidney Disease, Doctor: Dr. Meena
+Patient ID: 925, Name: Neha Gupta, Age: 57, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 926, Name: Kiran Das, Age: 20, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 927, Name: Vijay Rao, Age: 75, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 928, Name: Neha Reddy, Age: 18, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 929, Name: Amit Das, Age: 17, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 930, Name: Anita Kumar, Age: 13, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 931, Name: Neha Gupta, Age: 54, Disease: Flu, Doctor: Dr. Anil
+Patient ID: 932, Name: Priya Singh, Age: 79, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 933, Name: Vijay Gupta, Age: 46, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 934, Name: Kiran Gupta, Age: 8, Disease: Heart Disease, Doctor: Dr. Anil
+Patient ID: 935, Name: Anita Rao, Age: 19, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 936, Name: Anita Rao, Age: 25, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 937, Name: Lakshmi Sharma, Age: 60, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 938, Name: Kiran Sharma, Age: 53, Disease: Hypertension, Doctor: Dr. Meena
+Patient ID: 939, Name: Kiran Kumar, Age: 70, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 940, Name: Anita Gupta, Age: 25, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 941, Name: Vijay Das, Age: 6, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 942, Name: Lakshmi Rao, Age: 58, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 943, Name: Lakshmi Sharma, Age: 69, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 944, Name: Sita Naidu, Age: 75, Disease: Hypertension, Doctor: Dr. Ramesh
+Patient ID: 945, Name: Vijay Naidu, Age: 66, Disease: Cancer, Doctor: Dr. Kavitha
+Patient ID: 946, Name: Sita Patel, Age: 60, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 947, Name: Ravi Sharma, Age: 22, Disease: Kidney Disease, Doctor: Dr. Kavitha
+Patient ID: 948, Name: Priya Naidu, Age: 49, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 949, Name: Lakshmi Reddy, Age: 42, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 950, Name: Ravi Patel, Age: 37, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 951, Name: Kiran Iyer, Age: 85, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 952, Name: Sita Singh, Age: 45, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 953, Name: Rahul Patel, Age: 80, Disease: Diabetes, Doctor: Dr. Anil
+Patient ID: 954, Name: Sita Sharma, Age: 79, Disease: Flu, Doctor: Dr. Ramesh
+Patient ID: 955, Name: Lakshmi Kumar, Age: 2, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 956, Name: Lakshmi Iyer, Age: 8, Disease: Asthma, Doctor: Dr. Ramesh
+Patient ID: 957, Name: Vijay Gupta, Age: 82, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 958, Name: Amit Gupta, Age: 74, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 959, Name: Amit Naidu, Age: 67, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 960, Name: Ravi Das, Age: 50, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 961, Name: Ravi Iyer, Age: 68, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 962, Name: Lakshmi Naidu, Age: 35, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 963, Name: Lakshmi Gupta, Age: 54, Disease: Heart Disease, Doctor: Dr. Meena
+Patient ID: 964, Name: Lakshmi Singh, Age: 19, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 965, Name: Ravi Naidu, Age: 55, Disease: Cancer, Doctor: Dr. Ramesh
+Patient ID: 966, Name: Rahul Patel, Age: 72, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 967, Name: Lakshmi Gupta, Age: 21, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 968, Name: Lakshmi Iyer, Age: 89, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 969, Name: Anita Singh, Age: 50, Disease: COVID-19, Doctor: Dr. Kavitha
+Patient ID: 970, Name: Vijay Kumar, Age: 66, Disease: Flu, Doctor: Dr. Meena
+Patient ID: 971, Name: Sita Iyer, Age: 34, Disease: Hypertension, Doctor: Dr. Suresh
+Patient ID: 972, Name: Kiran Das, Age: 77, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 973, Name: Sita Naidu, Age: 31, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 974, Name: Rahul Sharma, Age: 42, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 975, Name: Sita Reddy, Age: 28, Disease: Kidney Disease, Doctor: Dr. Anil
+Patient ID: 976, Name: Kiran Naidu, Age: 53, Disease: Flu, Doctor: Dr. Kavitha
+Patient ID: 977, Name: Ravi Gupta, Age: 81, Disease: Hypertension, Doctor: Dr. Kavitha
+Patient ID: 978, Name: Sita Iyer, Age: 76, Disease: Cancer, Doctor: Dr. Anil
+Patient ID: 979, Name: Ravi Das, Age: 43, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 980, Name: Neha Gupta, Age: 35, Disease: Diabetes, Doctor: Dr. Kavitha
+Patient ID: 981, Name: Neha Das, Age: 75, Disease: Diabetes, Doctor: Dr. Suresh
+Patient ID: 982, Name: Ravi Singh, Age: 66, Disease: COVID-19, Doctor: Dr. Meena
+Patient ID: 983, Name: Priya Gupta, Age: 14, Disease: Kidney Disease, Doctor: Dr. Suresh
+Patient ID: 984, Name: Kiran Kumar, Age: 69, Disease: Asthma, Doctor: Dr. Anil
+Patient ID: 985, Name: Lakshmi Sharma, Age: 83, Disease: Asthma, Doctor: Dr. Meena
+Patient ID: 986, Name: Rahul Naidu, Age: 15, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 987, Name: Vijay Patel, Age: 41, Disease: COVID-19, Doctor: Dr. Anil
+Patient ID: 988, Name: Sita Singh, Age: 36, Disease: Cancer, Doctor: Dr. Suresh
+Patient ID: 989, Name: Ravi Singh, Age: 22, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 990, Name: Rahul Das, Age: 11, Disease: Heart Disease, Doctor: Dr. Ramesh
+Patient ID: 991, Name: Ravi Patel, Age: 85, Disease: Diabetes, Doctor: Dr. Ramesh
+Patient ID: 992, Name: Neha Rao, Age: 77, Disease: Asthma, Doctor: Dr. Suresh
+Patient ID: 993, Name: Ravi Singh, Age: 70, Disease: Hypertension, Doctor: Dr. Anil
+Patient ID: 994, Name: Rahul Gupta, Age: 18, Disease: Asthma, Doctor: Dr. Kavitha
+Patient ID: 995, Name: Ravi Iyer, Age: 17, Disease: Kidney Disease, Doctor: Dr. Ramesh
+Patient ID: 996, Name: Vijay Sharma, Age: 40, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 997, Name: Anita Iyer, Age: 72, Disease: COVID-19, Doctor: Dr. Suresh
+Patient ID: 998, Name: Rahul Gupta, Age: 7, Disease: Flu, Doctor: Dr. Suresh
+Patient ID: 999, Name: Kiran Reddy, Age: 81, Disease: Heart Disease, Doctor: Dr. Kavitha
+Patient ID: 1000, Name: Priya Reddy, Age: 64, Disease: COVID-19, Doctor: Dr. Meena
+
+====================================
+DATA RETRIEVAL & ANALYTICS
+==========================
+1. Retrieve EHR by Patient ID (BST Search)
+2. Display Sample of Patients (BST Inorder)
+3. Admission Date Analytics (Fenwick & Segment Tree)
+4. Back
+
+Choice: Enter Start Day Index: Enter End Day Index: Total admissions between Day 1 and Day 10: 15
+Peak admissions in a single day between Day 1 and Day 10: 3
+
+====================================
+DATA RETRIEVAL & ANALYTICS
+==========================
+1. Retrieve EHR by Patient ID (BST Search)
+2. Display Sample of Patients (BST Inorder)
+3. Admission Date Analytics (Fenwick & Segment Tree)
+4. Back
+
+Choice: 
+HEALTHNET
+INTELLIGENT HOSPITAL MANAGEMENT
+===============================
+1. Patient Management
+2. Data Retrieval & Analytics
+3. Contagious Disease Tracking
+4. Logistics & Routing
+5. Patient Sorting & Demographics
+6. Resource Optimization (Greedy & DP)
+7. Exit
+
+Choice: 
+====================================
+CONTAGIOUS DISEASE TRACKING
+===========================
+1. Trace Infection Spread (BFS)
+2. Deep Trace Infection Spread (DFS)
+3. Back
+
+Choice: Enter Start Patient ID: --- BFS Infection Trace (Layered Spread) ---
+Traced: 101 - Lakshmi Rao (Visakhapatnam, Kidney Disease)
+Traced: 92 - Rahul Gupta (Visakhapatnam, Kidney Disease)
+Traced: 96 - Amit Das (Visakhapatnam, Kidney Disease)
+Traced: 154 - Ravi Reddy (Visakhapatnam, Kidney Disease)
+Traced: 188 - Rahul Naidu (Visakhapatnam, Kidney Disease)
+Traced: 262 - Ravi Kumar (Visakhapatnam, Kidney Disease)
+Traced: 272 - Anita Gupta (Visakhapatnam, Kidney Disease)
+Traced: 281 - Amit Das (Visakhapatnam, Kidney Disease)
+Traced: 354 - Vijay Das (Visakhapatnam, Kidney Disease)
+Traced: 361 - Neha Sharma (Visakhapatnam, Kidney Disease)
+Traced: 491 - Sita Patel (Visakhapatnam, Kidney Disease)
+Traced: 500 - Anita Iyer (Visakhapatnam, Kidney Disease)
+Traced: 506 - Ravi Rao (Visakhapatnam, Kidney Disease)
+Traced: 533 - Amit Reddy (Visakhapatnam, Kidney Disease)
+Traced: 598 - Amit Das (Visakhapatnam, Kidney Disease)
+Traced: 601 - Amit Sharma (Visakhapatnam, Kidney Disease)
+Traced: 621 - Anita Singh (Visakhapatnam, Kidney Disease)
+Traced: 826 - Anita Gupta (Visakhapatnam, Kidney Disease)
+Traced: 847 - Lakshmi Das (Visakhapatnam, Kidney Disease)
+
+====================================
+CONTAGIOUS DISEASE TRACKING
+===========================
+1. Trace Infection Spread (BFS)
+2. Deep Trace Infection Spread (DFS)
+3. Back
+
+Choice: Enter Start Patient ID: --- DFS Infection Trace (Deep Chain Spread) ---
+Traced: 101 - Lakshmi Rao (Visakhapatnam, Kidney Disease)
+Traced: 92 - Rahul Gupta (Visakhapatnam, Kidney Disease)
+Traced: 96 - Amit Das (Visakhapatnam, Kidney Disease)
+Traced: 154 - Ravi Reddy (Visakhapatnam, Kidney Disease)
+Traced: 188 - Rahul Naidu (Visakhapatnam, Kidney Disease)
+Traced: 262 - Ravi Kumar (Visakhapatnam, Kidney Disease)
+Traced: 272 - Anita Gupta (Visakhapatnam, Kidney Disease)
+Traced: 281 - Amit Das (Visakhapatnam, Kidney Disease)
+Traced: 354 - Vijay Das (Visakhapatnam, Kidney Disease)
+Traced: 361 - Neha Sharma (Visakhapatnam, Kidney Disease)
+Traced: 491 - Sita Patel (Visakhapatnam, Kidney Disease)
+Traced: 500 - Anita Iyer (Visakhapatnam, Kidney Disease)
+Traced: 506 - Ravi Rao (Visakhapatnam, Kidney Disease)
+Traced: 533 - Amit Reddy (Visakhapatnam, Kidney Disease)
+Traced: 598 - Amit Das (Visakhapatnam, Kidney Disease)
+Traced: 601 - Amit Sharma (Visakhapatnam, Kidney Disease)
+Traced: 621 - Anita Singh (Visakhapatnam, Kidney Disease)
+Traced: 826 - Anita Gupta (Visakhapatnam, Kidney Disease)
+Traced: 847 - Lakshmi Das (Visakhapatnam, Kidney Disease)
+
+====================================
+CONTAGIOUS DISEASE TRACKING
+===========================
+1. Trace Infection Spread (BFS)
+2. Deep Trace Infection Spread (DFS)
+3. Back
+
+Choice: 
+HEALTHNET
+INTELLIGENT HOSPITAL MANAGEMENT
+===============================
+1. Patient Management
+2. Data Retrieval & Analytics
+3. Contagious Disease Tracking
+4. Logistics & Routing
+5. Patient Sorting & Demographics
+6. Resource Optimization (Greedy & DP)
+7. Exit
+
+Choice: 
+====================================
+LOGISTICS & ROUTING
+===================
+1. Find Shortest Ambulance Route (Dijkstra)
+2. Find Shortest Ambulance Route (Bellman-Ford)
+3. Design Logistics Supply Network (Kruskal)
+4. Design Logistics Supply Network (Prim)
+5. All-Pairs Shortest Distances (Floyd-Warshall)
+6. Display Available Cities
+7. Back
+
+Choice: Available Cities:
+0. Guntur
+1. Hyderabad
+2. Nellore
+3. Vijayawada
+4. Visakhapatnam
+
+====================================
+LOGISTICS & ROUTING
+===================
+1. Find Shortest Ambulance Route (Dijkstra)
+2. Find Shortest Ambulance Route (Bellman-Ford)
+3. Design Logistics Supply Network (Kruskal)
+4. Design Logistics Supply Network (Prim)
+5. All-Pairs Shortest Distances (Floyd-Warshall)
+6. Display Available Cities
+7. Back
+
+Choice: --- Kruskal's Logistics Supply Network (MST) ---
+Hyderabad - Visakhapatnam : 15 km
+Nellore - Vijayawada : 28 km
+Nellore - Visakhapatnam : 29 km
+Guntur - Hyderabad : 40 km
+Total Network Cost: 112 km
+
+====================================
+LOGISTICS & ROUTING
+===================
+1. Find Shortest Ambulance Route (Dijkstra)
+2. Find Shortest Ambulance Route (Bellman-Ford)
+3. Design Logistics Supply Network (Kruskal)
+4. Design Logistics Supply Network (Prim)
+5. All-Pairs Shortest Distances (Floyd-Warshall)
+6. Display Available Cities
+7. Back
+
+Choice: --- Prim's Logistics Supply Network (MST) ---
+Guntur - Hyderabad : 40 km
+Visakhapatnam - Nellore : 29 km
+Nellore - Vijayawada : 28 km
+Hyderabad - Visakhapatnam : 15 km
+Total Network Cost: 112 km
+
+====================================
+LOGISTICS & ROUTING
+===================
+1. Find Shortest Ambulance Route (Dijkstra)
+2. Find Shortest Ambulance Route (Bellman-Ford)
+3. Design Logistics Supply Network (Kruskal)
+4. Design Logistics Supply Network (Prim)
+5. All-Pairs Shortest Distances (Floyd-Warshall)
+6. Display Available Cities
+7. Back
+
+Choice: --- Floyd-Warshall All-Pairs Distances ---
+Guntur to Hyderabad: 40 km
+Guntur to Nellore: 73 km
+Guntur to Vijayawada: 58 km
+Guntur to Visakhapatnam: 55 km
+
+Hyderabad to Guntur: 40 km
+Hyderabad to Nellore: 44 km
+Hyderabad to Vijayawada: 35 km
+Hyderabad to Visakhapatnam: 15 km
+
+Nellore to Guntur: 73 km
+Nellore to Hyderabad: 44 km
+Nellore to Vijayawada: 28 km
+Nellore to Visakhapatnam: 29 km
+
+Vijayawada to Guntur: 58 km
+Vijayawada to Hyderabad: 35 km
+Vijayawada to Nellore: 28 km
+Vijayawada to Visakhapatnam: 50 km
+
+Visakhapatnam to Guntur: 55 km
+Visakhapatnam to Hyderabad: 15 km
+Visakhapatnam to Nellore: 29 km
+Visakhapatnam to Vijayawada: 50 km
+
+
+====================================
+LOGISTICS & ROUTING
+===================
+1. Find Shortest Ambulance Route (Dijkstra)
+2. Find Shortest Ambulance Route (Bellman-Ford)
+3. Design Logistics Supply Network (Kruskal)
+4. Design Logistics Supply Network (Prim)
+5. All-Pairs Shortest Distances (Floyd-Warshall)
+6. Display Available Cities
+7. Back
+
+Choice: Enter Start City Name or Index: --- Dijkstra Shortest Ambulance Route from Guntur ---
+To Guntur: 0 km
+To Hyderabad: 40 km
+To Nellore: 73 km
+To Vijayawada: 58 km
+To Visakhapatnam: 55 km
+
+====================================
+LOGISTICS & ROUTING
+===================
+1. Find Shortest Ambulance Route (Dijkstra)
+2. Find Shortest Ambulance Route (Bellman-Ford)
+3. Design Logistics Supply Network (Kruskal)
+4. Design Logistics Supply Network (Prim)
+5. All-Pairs Shortest Distances (Floyd-Warshall)
+6. Display Available Cities
+7. Back
+
+Choice: Enter Start City Name or Index: --- Bellman-Ford Shortest Ambulance Route from Guntur ---
+To Guntur: 0 km
+To Hyderabad: 40 km
+To Nellore: 73 km
+To Vijayawada: 58 km
+To Visakhapatnam: 55 km
+
+====================================
+LOGISTICS & ROUTING
+===================
+1. Find Shortest Ambulance Route (Dijkstra)
+2. Find Shortest Ambulance Route (Bellman-Ford)
+3. Design Logistics Supply Network (Kruskal)
+4. Design Logistics Supply Network (Prim)
+5. All-Pairs Shortest Distances (Floyd-Warshall)
+6. Display Available Cities
+7. Back
+
+Choice: 
+HEALTHNET
+INTELLIGENT HOSPITAL MANAGEMENT
+===============================
+1. Patient Management
+2. Data Retrieval & Analytics
+3. Contagious Disease Tracking
+4. Logistics & Routing
+5. Patient Sorting & Demographics
+6. Resource Optimization (Greedy & DP)
+7. Exit
+
+Choice: 
+====================================
+PATIENT SORTING & DEMOGRAPHICS
+==============================
+1. Sort Patients by Heart Rate (QuickSort)
+2. Sort Patients by Sugar Level (HeapSort Max)
+3. Sort Patients by Weight (HeapSort Min)
+4. Sort Patients by Name (MergeSort)
+5. Sort Patients by Age (CountSort)
+6. Sort Patients by Phone (RadixSort)
+7. Back
+
+Choice: Patients sorted by Heart Rate (Highest First).
+
+====================================
+PATIENT SORTING & DEMOGRAPHICS
+==============================
+1. Sort Patients by Heart Rate (QuickSort)
+2. Sort Patients by Sugar Level (HeapSort Max)
+3. Sort Patients by Weight (HeapSort Min)
+4. Sort Patients by Name (MergeSort)
+5. Sort Patients by Age (CountSort)
+6. Sort Patients by Phone (RadixSort)
+7. Back
+
+Choice: Patients sorted by Sugar Level (Highest First).
+
+====================================
+PATIENT SORTING & DEMOGRAPHICS
+==============================
+1. Sort Patients by Heart Rate (QuickSort)
+2. Sort Patients by Sugar Level (HeapSort Max)
+3. Sort Patients by Weight (HeapSort Min)
+4. Sort Patients by Name (MergeSort)
+5. Sort Patients by Age (CountSort)
+6. Sort Patients by Phone (RadixSort)
+7. Back
+
+Choice: Patients sorted by Weight (Lowest First).
+
+====================================
+PATIENT SORTING & DEMOGRAPHICS
+==============================
+1. Sort Patients by Heart Rate (QuickSort)
+2. Sort Patients by Sugar Level (HeapSort Max)
+3. Sort Patients by Weight (HeapSort Min)
+4. Sort Patients by Name (MergeSort)
+5. Sort Patients by Age (CountSort)
+6. Sort Patients by Phone (RadixSort)
+7. Back
+
+Choice: Patients sorted by Name (Alphabetical).
+
+====================================
+PATIENT SORTING & DEMOGRAPHICS
+==============================
+1. Sort Patients by Heart Rate (QuickSort)
+2. Sort Patients by Sugar Level (HeapSort Max)
+3. Sort Patients by Weight (HeapSort Min)
+4. Sort Patients by Name (MergeSort)
+5. Sort Patients by Age (CountSort)
+6. Sort Patients by Phone (RadixSort)
+7. Back
+
+Choice: Patients sorted by Age (CountSort O(N)).
+
+====================================
+PATIENT SORTING & DEMOGRAPHICS
+==============================
+1. Sort Patients by Heart Rate (QuickSort)
+2. Sort Patients by Sugar Level (HeapSort Max)
+3. Sort Patients by Weight (HeapSort Min)
+4. Sort Patients by Name (MergeSort)
+5. Sort Patients by Age (CountSort)
+6. Sort Patients by Phone (RadixSort)
+7. Back
+
+Choice: Patients sorted by Phone Number (RadixSort).
+
+====================================
+PATIENT SORTING & DEMOGRAPHICS
+==============================
+1. Sort Patients by Heart Rate (QuickSort)
+2. Sort Patients by Sugar Level (HeapSort Max)
+3. Sort Patients by Weight (HeapSort Min)
+4. Sort Patients by Name (MergeSort)
+5. Sort Patients by Age (CountSort)
+6. Sort Patients by Phone (RadixSort)
+7. Back
+
+Choice: 
+HEALTHNET
+INTELLIGENT HOSPITAL MANAGEMENT
+===============================
+1. Patient Management
+2. Data Retrieval & Analytics
+3. Contagious Disease Tracking
+4. Logistics & Routing
+5. Patient Sorting & Demographics
+6. Resource Optimization (Greedy & DP)
+7. Exit
+
+Choice: 
+====================================
+RESOURCE OPTIMIZATION
+=====================
+1. Schedule ICU Beds (Activity Selection)
+2. Emergency Airlift Triage (Knapsack 0/1)
+3. Pharmacy Dosage Calculator (Coin Change)
+4. Back
+
+Choice: Maximum sequentially treatable patients in 1 ICU bed: 261
+Scheduled Patient IDs (first 10): [464, 884, 384, 959, 43, 83, 266, 909, 247, 861]
+
+====================================
+RESOURCE OPTIMIZATION
+=====================
+1. Schedule ICU Beds (Activity Selection)
+2. Emergency Airlift Triage (Knapsack 0/1)
+3. Pharmacy Dosage Calculator (Coin Change)
+4. Back
+
+Choice: Enter Helicopter Max Weight Capacity (kg): Maximum severity score saved in airlift: 1942
+Selected Patients: Ravi Singh Lakshmi Gupta Lakshmi Patel Kiran Gupta Lakshmi Iyer Priya Patel Ravi Sharma Vijay Naidu Rahul Naidu Sita Kumar Kiran Iyer Anita Reddy 
+
+====================================
+RESOURCE OPTIMIZATION
+=====================
+1. Schedule ICU Beds (Activity Selection)
+2. Emergency Airlift Triage (Knapsack 0/1)
+3. Pharmacy Dosage Calculator (Coin Change)
+4. Back
+
+Choice: Enter Target Prescription Dosage (mg): Minimum standard pills required for 50mg: 1
+
+====================================
+RESOURCE OPTIMIZATION
+=====================
+1. Schedule ICU Beds (Activity Selection)
+2. Emergency Airlift Triage (Knapsack 0/1)
+3. Pharmacy Dosage Calculator (Coin Change)
+4. Back
+
+Choice: 
+HEALTHNET
+INTELLIGENT HOSPITAL MANAGEMENT
+===============================
+1. Patient Management
+2. Data Retrieval & Analytics
+3. Contagious Disease Tracking
+4. Logistics & Routing
+5. Patient Sorting & Demographics
+6. Resource Optimization (Greedy & DP)
+7. Exit
+
+Choice: Exiting HealthNet... Goodbye!
